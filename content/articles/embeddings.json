@@ -29,6 +29,14 @@
       "text": "The phrase “book a flight” may be closer to “reserve airline tickets” than “bake a cake” in a semantic embedding space, even though the first two share few literal words. A vector search can find related passages that keyword search misses."
     },
     {
+      "heading": "Compare directions instead of words",
+      "text": "Imagine representing two fictional phrases as vectors: apple fruit = (1, 0.1), pear fruit = (0.9, 0.2), laptop = (0.1, 1). The first two point in similar directions. A similarity measure such as cosine similarity compares the angle rather than the exact words. Real embeddings have many dimensions and their values are learned, not manually assigned categories."
+    },
+    {
+      "heading": "Why similarity is not correctness",
+      "text": "Two passages may be similar because they discuss the same subject while disagreeing about the answer. A search for return policy might retrieve an old policy and a new one. Add dates and permissions, combine retrieval with exact matches when needed, and evaluate whether the selected passages actually answer the question."
+    },
+    {
       "heading": "Check your understanding",
       "text": "Are embeddings a compressed copy of a document that can reliably be decoded back into its original words?"
     }
@@ -40,7 +48,7 @@
     }
   ],
   "check_answer": "No. Embeddings encode features for a purpose such as similarity; they are not guaranteed reversible copies.",
-  "stage": 4,
+  "stage": 7,
   "practice": "On paper, group six phrases by meaning, then compare with how keyword search would group them. Try the embedding simulation in howshift Lab.",
   "diagram": [
     "Text or image",

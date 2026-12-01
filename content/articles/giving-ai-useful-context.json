@@ -4,8 +4,8 @@
   "category": "Learn",
   "kind": "lesson",
   "level": "Beginner",
-  "stage": 2,
-  "order": 2,
+  "stage": 8,
+  "order": 3,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
@@ -25,6 +25,10 @@
     {
       "heading": "A worked example",
       "text": "“Plan a meal” leaves many choices open. Adding “four people, vegetarian, 30 minutes, no oven, ingredients are lentils and rice” narrows the solution. A good answer should not invent another kitchen appliance."
+    },
+    {
+      "heading": "Separate constraints from background",
+      "text": "For a family outing, provide date, age range, accessibility needs, starting area and budget. Distinguish firm constraints from preferences: must be indoors versus preferably near home. Ask for assumptions and missing information before recommendations. Supplying context can improve relevance without modifying the underlying model."
     },
     {
       "heading": "Check your understanding",

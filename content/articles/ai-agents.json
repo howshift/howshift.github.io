@@ -29,18 +29,30 @@
       "text": "A travel research agent could gather official destination information, compare options and prepare a draft itinerary. Booking a flight would require explicit authorization and verified details. The agent should stop after the requested research or when a required permission is missing."
     },
     {
+      "heading": "A goal is different from an instruction sequence",
+      "text": "A conventional script might send a weekly report every Monday using fixed steps. A tool-using agent may receive a goal, inspect available data, choose a next action and adapt based on the outcome. The degree of autonomy varies. Some systems use only one model call, while others run iterative loops."
+    },
+    {
+      "heading": "A bounded example",
+      "text": "A travel research agent receives a destination, budget and date range. It can search approved sources, compare candidate itineraries and ask a follow-up if information is missing. It cannot book tickets unless an authorized booking tool and explicit approval permit that action. After a defined number of unsuccessful attempts it stops and reports uncertainty."
+    },
+    {
+      "heading": "Evaluate the whole loop",
+      "text": "Test whether the agent chose appropriate tools, respected constraints, handled failed calls, avoided repeated side effects and achieved the task. A polished final summary can hide a bad intermediate action. Log decisions and tool results in a privacy-conscious manner and require confirmation before consequential operations."
+    },
+    {
       "heading": "Check your understanding",
       "text": "What happens if an agent cannot complete a required tool call?"
     }
   ],
   "sources": [
     {
-      "label": "Further reading — technical and educational background",
+      "label": "Anthropic — Building effective AI agents",
       "url": "https://www.anthropic.com/research/building-effective-agents"
     }
   ],
   "check_answer": "It should report the failure or take an authorized fallback rather than pretend the action succeeded.",
-  "stage": 7,
+  "stage": 15,
   "practice": "Describe a fictional appointment research agent. List allowed read-only tools, actions that need approval, and when it must stop.",
   "diagram": [
     "Goal",

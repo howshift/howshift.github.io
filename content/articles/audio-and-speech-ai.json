@@ -4,8 +4,8 @@
   "category": "Learn",
   "kind": "lesson",
   "level": "Intermediate",
-  "stage": 5,
-  "order": 5,
+  "stage": 10,
+  "order": 1,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
@@ -24,6 +24,14 @@
     {
       "heading": "A worked example",
       "text": "A meeting recording can be transcribed and then summarized. A wrong transcription of a name can affect the summary, so review the important details. Text-to-speech can read the corrected summary aloud."
+    },
+    {
+      "heading": "From sound to features",
+      "text": "A microphone samples changing air pressure into numbers. At 16,000 samples per second, a three-second recording contains 48,000 samples per channel. Systems may convert short windows of samples into time-frequency representations, then use neural networks to infer words or other properties. Sample rate and model design vary."
+    },
+    {
+      "heading": "Speech recognition versus synthesis",
+      "text": "Recognition maps audio toward text or structured information. Synthesis generates audio from text or other controls. Speaker diarization attempts to identify who spoke when without necessarily knowing identities. Background noise, accents, overlapping speakers and unusual names can affect transcripts. For important records, verify the text and obtain appropriate recording consent."
     },
     {
       "heading": "Check your understanding",

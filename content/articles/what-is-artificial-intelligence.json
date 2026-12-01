@@ -29,6 +29,18 @@
       "text": "A spam detector receives a message, converts its features into numbers, estimates whether it resembles spam and then returns a label. A chat assistant receives your question and produces a response. Both involve AI, but their outputs and training objectives are different."
     },
     {
+      "heading": "Three different kinds of task",
+      "text": "Think about a spam filter, a navigation app and a writing assistant. The first may classify messages, the second may search possible routes and predict traffic, and the third may generate language. All can use AI, but they solve different problems. A calculator following a fixed arithmetic rule is not normally described as AI merely because it is useful. Modern products often combine rules, search, optimization and learned models. The useful question is which mechanism makes a given task possible."
+    },
+    {
+      "heading": "What is learned and what is programmed?",
+      "text": "Engineers still write software to collect inputs, define objectives, select algorithms and display results. A learning algorithm adjusts model parameters using examples. At use time the application feeds new input into the model and interprets its output. For example a spam classifier may assign a score to a message, while a separate rule decides whether to move it to a folder. The model does not need to know what a folder is."
+    },
+    {
+      "heading": "What AI is not",
+      "text": "A fluent answer is not proof of human-like understanding, consciousness or access to current information. A model can perform impressively on a task while struggling with a small change in the question. Treat the capabilities as observable properties of a system. Ask what information it receives, what it can do and how you would check success."
+    },
+    {
       "heading": "Check your understanding",
       "text": "Is every computer program AI?"
     }

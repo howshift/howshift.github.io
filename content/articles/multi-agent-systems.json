@@ -4,7 +4,7 @@
   "category": "Learn",
   "kind": "lesson",
   "level": "Advanced",
-  "order": 3,
+  "order": 2,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
@@ -29,6 +29,10 @@
       "text": "A fictional newsletter system has a researcher gather sources, a writer draft a summary and a reviewer check claims against sources. A single assistant with a checklist might be sufficient for a small newsletter."
     },
     {
+      "heading": "Division of work is not a guarantee",
+      "text": "One agent gathers fictional product specifications, another checks consistency, and a third drafts a comparison. If all three use the same incorrect source, agreement is not independent verification. Define shared data formats, ownership of tasks, access rights and a coordinator that handles disagreements. Measure whether added complexity actually improves outcomes."
+    },
+    {
       "heading": "Check your understanding",
       "text": "Do three agents automatically produce a better answer than one?"
     }
@@ -40,7 +44,7 @@
     }
   ],
   "check_answer": "No. Measure whether specialization and independent checking actually improve outcomes.",
-  "stage": 7,
+  "stage": 16,
   "practice": "Design a three-role workflow. Define each role’s inputs, outputs and how disagreement will be resolved.",
   "diagram": [
     "Orchestrator",

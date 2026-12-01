@@ -35,6 +35,10 @@
     {
       "heading": "Make the result your own",
       "text": "Lodging $1,100; food $600; activities $350; transport $200; buffer $250. Total $2,500. A $100 lodging increase can come from the buffer if acceptable. Adapt the sample to your own constraints rather than assuming it is a personalized recommendation."
+    },
+    {
+      "heading": "Compare two fictional budgets",
+      "text": "Example for four people: transportation $400, lodging $600, food $240, activities $160, local transport $100, contingency $150. Total $1,650. If lodging rises by $120, the total becomes $1,770 unless another category is reduced. Ask the assistant to create a base and higher-cost scenario, while confirming actual prices and cancellation rules independently."
     }
   ],
   "sources": [

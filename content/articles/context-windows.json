@@ -4,7 +4,7 @@
   "category": "Learn",
   "kind": "lesson",
   "level": "Intermediate",
-  "order": 3,
+  "order": 2,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
@@ -29,6 +29,10 @@
       "text": "You give an assistant a fictional 50-page manual and ask a question about page 42. If the system only includes the first pages, the answer may miss the relevant rule. Retrieval can supply the specific passage instead."
     },
     {
+      "heading": "A document is not unlimited memory",
+      "text": "Suppose a context budget has to accommodate application instructions, the question, relevant document excerpts and the eventual answer. Adding a long appendix can push out important passages. Break the task into sections, retrieve the passages that answer the question, and ask for evidence. A larger window helps with capacity, but it does not guarantee every relevant detail will be used correctly."
+    },
+    {
       "heading": "Check your understanding",
       "text": "Does a longer context window guarantee perfect recall?"
     }
@@ -40,7 +44,7 @@
     }
   ],
   "check_answer": "No. It increases capacity, but retrieval and attention to relevant information still matter.",
-  "stage": 4,
+  "stage": 8,
   "practice": "Write a short policy with an exception at the end. Ask a question about the exception and request the exact supporting sentence.",
   "diagram": [
     "Conversation",

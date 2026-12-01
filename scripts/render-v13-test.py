@@ -1,0 +1,27 @@
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+import re,json,os
+root=Path(__file__).resolve().parents[1]/'dist';shots=Path(os.environ.get('HS_SCREENSHOTS',str(root.parent.parent/'howshift-v13-screenshots')));shots.mkdir(exist_ok=True)
+def render(path,query=''):
+ s=(root/path).read_text();s=re.sub(r'<link rel="stylesheet" href="[^\"]+">',lambda m:'<style>'+ (root/'assets/style.css').read_text()+'</style>',s)
+ def js(m):
+  x=(root/'assets'/m[1]).read_text()
+  if m[1].startswith('discover.'):x=x.replace('location.search',json.dumps('?q='+query))
+  return '<script>'+x+'</script>'
+ return re.sub(r'<script src="(?:\.\./)?assets/([^"/]+)" defer></script>',js,s)
+with sync_playwright() as p:
+ b=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox']);page=b.new_page(viewport={'width':1440,'height':1000});page.set_default_timeout(3500);errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
+ def show(path,query=''):page.set_content(render(path,query));page.evaluate('window.scrollTo({top:0,behavior:"instant"})');page.wait_for_timeout(150)
+ show('index.html');page.get_by_role('button',name='Plan my family meals',exact=True).click();assert page.locator('#discover-query').input_value()=='Plan my family meals';assert page.locator('#discover-form').get_attribute('action')=='discover.html';assert page.locator('#discover-form').get_attribute('method')=='get';page.get_by_role('button',name='Learn AI',exact=False).first.click();assert page.locator('.navgroup.open').count()==1;page.keyboard.press('Escape');page.screenshot(path=str(shots/'homepage.png'))
+ for query,expected in [('', 'Not sure'),('Plan my family meals','starting points'),('plan a vacation','starting points'),('zzzzzzzz','No direct match'),('RAG','starting points')]:
+  show('discover.html',query);assert expected in page.locator('#discovery-summary').inner_text();assert page.locator('[data-discovery-card]:visible').count()>0
+  if query=='Plan my family meals':assert page.locator('a[href="tools.html#recipe"]:visible').count()>0;page.screenshot(path=str(shots/'discovery.png'))
+  if query=='plan a vacation':assert page.locator('a[href="tools.html#travel"]:visible').count()>0
+  if query=='RAG':assert page.locator('a[href="articles/retrieval-augmented-generation.html"]:visible').count()>0
+ show('learn.html');assert page.locator('.module-card').count()==18;page.screenshot(path=str(shots/'academy.png'));assert page.locator('#continue-learning').get_attribute('href')=='articles/what-is-artificial-intelligence.html';show('academy/module-01.html');assert page.locator('.lessonlist a').count()==5;page.locator('.module-quiz details summary').first.click();assert page.locator('.module-quiz details').first.get_attribute('open') is not None;page.evaluate('scrollTo(0,0)');page.screenshot(path=str(shots/'module.png'))
+ show('glossary.html');assert page.locator('.glossary-entry').count()==105;page.locator('#glossary-query').fill('retrieval-augmented generation');assert page.locator('.glossary-entry:visible').count()>=1;page.screenshot(path=str(shots/'glossary.png'))
+ show('architecture.html');assert page.locator('[data-demo] .demo').count()==5;page.locator('[data-demo=conversation] [data-next]').click();assert page.locator('[data-demo=conversation] .demo-output h3').inner_text()=='Context preparation';assert page.locator('[data-sum]').inner_text()=='0.700';assert page.locator('[data-output]').inner_text()=='0.668';page.locator('[data-train]').click();assert page.locator('[data-weight]').inner_text()=='3.800';assert page.locator('[data-loss]').inner_text()=='0.360';page.locator('[data-pattern=clear]').click();assert page.locator('[data-pixel-count]').inner_text().startswith('0 dark');page.locator('[data-pixel]').first.click();assert page.locator('[data-pixel-count]').inner_text().startswith('1 dark');page.locator('[data-demo=retrieval] select').select_option('opening hours');assert 'No relevant passage' in page.locator('[data-grounded]').inner_text();page.locator('[data-demo=neuron]').scroll_into_view_if_needed();page.screenshot(path=str(shots/'neuron.png'));show('articles/retrieval-augmented-generation.html');assert page.locator('.classroom-lessons [aria-current=page]').count()==1;page.screenshot(path=str(shots/'rag-lesson.png'))
+ show('articles/plan-a-week-of-meals.html');assert '1.2 kg chicken' in page.locator('.article').inner_text();page.screenshot(path=str(shots/'meal-guide.png'))
+ for w in [390,768]:
+  page.set_viewport_size({'width':w,'height':844});show('learn.html');assert page.evaluate('document.documentElement.scrollWidth<=innerWidth');page.screenshot(path=str(shots/f'academy-{w}.png'));show('architecture.html');assert page.evaluate('document.documentElement.scrollWidth<=innerWidth');show('articles/computer-vision.html');assert page.evaluate('document.documentElement.scrollWidth<=innerWidth');show('index.html');assert page.evaluate('document.documentElement.scrollWidth<=innerWidth');page.locator('#menu').click();assert page.locator('#nav').get_attribute('class').find('mobile-open')>=0;page.get_by_role('button',name='Tools',exact=False).first.click();assert page.locator('.navgroup.open').count()==1
+ assert not errors,errors;print('PASS: rendered-page native form attributes, suggestion selection, five query cases; 18 module cards, module quiz, glossary, five demo calculations/interactions; desktop, mobile/tablet overflow, dropdown/mobile navigation controls. Actual URL navigation and storage persistence not tested.');b.close()

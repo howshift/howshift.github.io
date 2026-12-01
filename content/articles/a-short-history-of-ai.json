@@ -29,6 +29,10 @@
       "text": "A historical chess system might search possible moves and evaluate positions, while a contemporary game-playing system can learn a policy from experience. A modern chat assistant is a separate application of AI: it generates language and may use external tools."
     },
     {
+      "heading": "Four shifts in approach",
+      "text": "Early symbolic systems used rules written by experts. Statistical learning approaches learned from examples; neural networks later benefited from larger datasets and more computation. The transformer architecture, introduced in 2017, helped scale language processing. Modern generative assistants often combine learned models with retrieval and tools. These approaches overlap: a modern product can still use fixed rules to decide when a model may call an external service."
+    },
+    {
       "heading": "Check your understanding",
       "text": "Did generative AI replace all previous AI techniques?"
     }

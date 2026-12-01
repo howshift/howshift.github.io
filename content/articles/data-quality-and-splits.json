@@ -1,0 +1,54 @@
+{
+  "slug": "data-quality-and-splits",
+  "title": "Data quality and training, validation and test sets",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Intermediate",
+  "date": "2026-11-30",
+  "tags": [
+    "AI literacy",
+    "Data quality and training, validation and test sets"
+  ],
+  "description": "Learn why the examples a model sees—and those it does not see—matter.",
+  "sections": [
+    {
+      "heading": "Start with a familiar situation",
+      "text": "Imagine teaching a child to recognize different kinds of fruit. Showing only bright red apples and green pears may teach a shortcut: red means apple. A green apple challenges that rule. Machine learning faces a similar problem. Data must represent the range of situations where the system will be used, not merely be easy to collect."
+    },
+    {
+      "heading": "What makes an example useful?",
+      "text": "An example contains inputs and, for supervised learning, a target. A photo of an apple might contain pixels as inputs and the label apple as the target. A mislabeled photo teaches the model the wrong association. Missing values, duplicate records, inconsistent units and sampling bias can all affect learning. Adding more examples is helpful only if they add relevant information."
+    },
+    {
+      "heading": "Three different jobs for three sets",
+      "text": "The training set is used to fit parameters. The validation set is used to choose model settings or decide when to stop training. The test set is held aside until evaluation. If you keep adjusting the model after seeing test results, the test set becomes another validation set and no longer provides an independent estimate. When records share a person, document or time period, split by that grouping when appropriate; random splitting can leak information."
+    },
+    {
+      "heading": "Worked example: 100 photographs",
+      "text": "Suppose you have 100 independent labeled fruit photos. You might set aside 20 for testing, use 15 for validation and train on 65. These numbers are illustrative, not universal. If the 100 photos were actually ten bursts of nearly identical photos, splitting individual images would be misleading. Instead assign each burst entirely to one set."
+    },
+    {
+      "heading": "Quality is a design decision",
+      "text": "Decide what conditions the model must handle: indoor light, outdoor light, different varieties, unusual angles. Record the collection process and the intended use. Measure performance separately on important conditions. If a model fails on green apples, collect more representative examples and retest with fresh held-out data."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Further study",
+      "url": "https://developers.google.com/machine-learning/crash-course"
+    }
+  ],
+  "verify": "This is a simplified teaching example; actual system architecture and results vary.",
+  "stage": 2,
+  "order": 2,
+  "practice": "Ten pictures are taken of each apple in quick succession. Why should photographs of the same apple stay in the same split?",
+  "check_answer": "Otherwise the model may recognize the same apple or background in both training and test data, inflating the apparent ability to generalize.",
+  "diagram": [
+    "Collect",
+    "Clean and label",
+    "Split by independent group",
+    "Train",
+    "Validate",
+    "Test"
+  ]
+}

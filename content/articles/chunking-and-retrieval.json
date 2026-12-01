@@ -4,8 +4,8 @@
   "category": "Learn",
   "kind": "lesson",
   "level": "Intermediate",
-  "stage": 6,
-  "order": 3,
+  "stage": 12,
+  "order": 2,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
@@ -24,6 +24,10 @@
     {
       "heading": "A worked example",
       "text": "A return policy has one paragraph for standard items and another for final sale. A chunk that omits the heading “Final sale” may cause the exception to be misinterpreted. Including headings and metadata makes the passage easier to use."
+    },
+    {
+      "heading": "Keep a condition with its exception",
+      "text": "Imagine a policy states returns are allowed for 30 days, except clearance items. Splitting the exception into an unrelated chunk may make the general passage misleading. Preserve heading, document identity and relevant neighboring text. Compare different chunk sizes with a small evaluation set. Reranking can improve ordering but cannot select a passage missing from the candidate set."
     },
     {
       "heading": "Check your understanding",

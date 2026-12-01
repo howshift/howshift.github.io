@@ -4,7 +4,7 @@
   "category": "Learn",
   "kind": "lesson",
   "level": "Beginner",
-  "stage": 2,
+  "stage": 11,
   "order": 3,
   "date": "2026-11-30",
   "tags": [
@@ -25,6 +25,10 @@
     {
       "heading": "A worked example",
       "text": "Give an assistant a fictional event policy with three rules. Ask “Which rule governs cancellation?” Request the exact sentence or page. If it cannot find the evidence, a good answer should state that."
+    },
+    {
+      "heading": "Extract before summarizing",
+      "text": "Use a fictional two-page event plan. Ask for a table containing task, responsible role, due date and source paragraph. Mark unassigned tasks as not specified. Then ask for a short summary using only that table. This sequence makes unsupported details easier to catch. Verify the output against the actual document, especially dates and names."
     },
     {
       "heading": "Check your understanding",

@@ -4,8 +4,8 @@
   "category": "Learn",
   "kind": "lesson",
   "level": "Advanced",
-  "stage": 7,
-  "order": 8,
+  "stage": 17,
+  "order": 3,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
@@ -25,6 +25,10 @@
     {
       "heading": "A worked example",
       "text": "A fictional recipe assistant should accept ingredients and time and return two recipes. Test cases include missing ingredients, dietary constraints and an unrealistic time limit. A useful prototype should ask for missing facts instead of inventing them."
+    },
+    {
+      "heading": "Write the acceptance criteria",
+      "text": "A personal study assistant should produce a five-question quiz based on a supplied passage and separate answers from questions. Test three passages and one empty input. Decide what the assistant should do when there is insufficient information. Measure whether the actual output satisfies the criteria before adding features."
     },
     {
       "heading": "Check your understanding",

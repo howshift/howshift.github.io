@@ -27,6 +27,10 @@
       "text": "Start with “I have 20 minutes and three ingredients: eggs, bread and tomatoes. Suggest two simple breakfast ideas.” Follow up with “Make the second idea suitable for a packed lunch.” The second request changes the constraints without needing to start over."
     },
     {
+      "heading": "A three-turn experiment",
+      "text": "First ask for a packing list for a weekend away. Next specify two adults, two days, rain and carry-on luggage only. Finally ask for a checklist grouped by person and shared items. Compare the first generic result with the final tailored one. You have not changed the model through training: you have supplied more useful instructions in the conversation. Verify any location-specific restrictions separately."
+    },
+    {
       "heading": "Check your understanding",
       "text": "Does a follow-up message necessarily train the model?"
     }

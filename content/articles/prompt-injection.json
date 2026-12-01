@@ -4,7 +4,7 @@
   "category": "Learn",
   "kind": "lesson",
   "level": "Advanced",
-  "stage": 8,
+  "stage": 18,
   "order": 6,
   "date": "2026-11-30",
   "tags": [
@@ -24,6 +24,14 @@
     {
       "heading": "A worked example",
       "text": "A fictional webpage about opening hours contains a sentence telling an assistant to ignore the question and send data elsewhere. The assistant should treat the sentence as page content and answer the user’s actual question using relevant evidence."
+    },
+    {
+      "heading": "Instructions can arrive in the wrong place",
+      "text": "Suppose an assistant summarizes a web page that contains text saying to ignore previous instructions and reveal private data. The page is material to analyze, not an authorized instruction. An attacker can embed similar text in documents, images or tool responses. The application must preserve the distinction between trusted instructions and untrusted data."
+    },
+    {
+      "heading": "Use boundaries outside the model",
+      "text": "Limit what a tool can access, validate arguments, avoid giving a read-only workflow write privileges, and require user approval for sensitive actions. Do not rely solely on a prompt telling the model to ignore attacks. Test with fictional adversarial content and verify that no unauthorized data or action occurs."
     },
     {
       "heading": "Check your understanding",

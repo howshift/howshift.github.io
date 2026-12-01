@@ -4,8 +4,8 @@
   "category": "Learn",
   "kind": "lesson",
   "level": "Intermediate",
-  "stage": 3,
-  "order": 5,
+  "stage": 2,
+  "order": 1,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
@@ -24,6 +24,10 @@
     {
       "heading": "A worked example",
       "text": "To predict whether a delivery will be late, distance and weather available before departure may be legitimate features. The actual arrival time is the label and must not be provided as an input at prediction time."
+    },
+    {
+      "heading": "Predicting a notebook price",
+      "text": "A small dataset might have columns quantity, brand and total price. Quantity and brand can be inputs or features, and total price can be the target label for a supervised regression task. If you use the final price as an input while trying to predict that same price, you have leaked the answer. Choose features that would actually be available when making a prediction."
     },
     {
       "heading": "Check your understanding",

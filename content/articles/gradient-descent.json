@@ -1,0 +1,53 @@
+{
+  "slug": "gradient-descent",
+  "title": "How a model learns from errors",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Intermediate",
+  "date": "2026-11-30",
+  "tags": [
+    "AI literacy",
+    "How a model learns from errors"
+  ],
+  "description": "Follow a tiny numerical model as it adjusts a weight to reduce prediction error.",
+  "sections": [
+    {
+      "heading": "Learning means changing parameters",
+      "text": "Suppose a model estimates the cost of buying several identical notebooks. It uses the formula prediction = quantity × weight. We want the weight to represent the price per notebook, but the model starts at 2. If three notebooks actually cost 12, its prediction is 6. The difference gives us a signal that the current parameter needs adjustment."
+    },
+    {
+      "heading": "Loss measures how bad a prediction is",
+      "text": "For one training example we can use squared error: (prediction − target)². Here the error is −6, so the loss is 36. Squaring prevents positive and negative errors from cancelling. Other tasks use different losses; classification models often use cross-entropy rather than squared error."
+    },
+    {
+      "heading": "Gradient descent takes a step downhill",
+      "text": "The gradient tells us how a tiny change in a parameter would change the loss. For this example the derivative with respect to the weight is 2 × 3 × (6 − 12) = −36. With learning rate 0.05 the next weight is 2 − 0.05 × (−36) = 3.8. The new prediction is 11.4 and the loss becomes 0.36. The learning rate controls how far the update moves. A large step can overshoot; a small step can be slow."
+    },
+    {
+      "heading": "From one weight to millions",
+      "text": "A neural network has many parameters. Backpropagation calculates derivatives through the operations of the network; an optimizer uses the gradients to update parameters. Modern optimizers may adapt their step sizes. Training generally repeats over many batches of examples. The model is not consciously noticing errors: numerical operations change weights to optimize the chosen objective."
+    },
+    {
+      "heading": "Why lower loss is not the whole story",
+      "text": "A model can memorize training examples while failing on unfamiliar ones. Track performance on validation examples, choose an appropriate objective and test independently. A low average error can hide poor results for a small but important group."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Further study",
+      "url": "https://developers.google.com/machine-learning/crash-course"
+    }
+  ],
+  "verify": "This is a simplified teaching example; actual system architecture and results vary.",
+  "stage": 3,
+  "order": 5,
+  "practice": "With quantity 2, weight 3 and target 8, calculate prediction, error and squared loss.",
+  "check_answer": "Prediction 6, error −2, squared loss 4. Try the training explorer to see several updates.",
+  "diagram": [
+    "Predict",
+    "Calculate loss",
+    "Calculate gradient",
+    "Update parameters",
+    "Repeat"
+  ]
+}

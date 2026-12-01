@@ -4,8 +4,8 @@
   "category": "Learn",
   "kind": "lesson",
   "level": "Intermediate",
-  "stage": 6,
-  "order": 7,
+  "stage": 14,
+  "order": 1,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
@@ -25,6 +25,10 @@
     {
       "heading": "A worked example",
       "text": "A fictional inventory API can return stock for a product ID. The AI should not invent an inventory count when the request fails. A separate write operation to order stock would need more restrictive permissions."
+    },
+    {
+      "heading": "Read-only versus write access",
+      "text": "A calendar integration might expose a search endpoint and a separate create-event endpoint. A request to find open slots only needs read access. Creating an event changes data and needs the appropriate authorization and confirmation. Validate time zones and parameters before the call, and handle failures without silently retrying operations that could create duplicates."
     },
     {
       "heading": "Check your understanding",

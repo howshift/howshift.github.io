@@ -29,6 +29,10 @@
       "text": "A school practice-question generator can provide examples while a teacher checks age suitability and correctness. A system influencing student placement would need substantially stronger evidence, governance and oversight."
     },
     {
+      "heading": "Define responsibility through design",
+      "text": "A school learning assistant can support practice but should not make consequential grading decisions without appropriate review. Define who owns the system, what data it may use, how errors are reported, and what happens when it fails. Document intended use and test against foreseeable misuse. Responsible AI is an ongoing process, not a single disclaimer."
+    },
+    {
       "heading": "Check your understanding",
       "text": "Is responsible AI only about model training?"
     }
@@ -40,7 +44,7 @@
     }
   ],
   "check_answer": "No. It also includes deployment, data access, evaluation, monitoring and human oversight.",
-  "stage": 8,
+  "stage": 18,
   "practice": "Choose an AI use case and write three benefits, three possible failures and three safeguards. Decide who is responsible for each safeguard.",
   "diagram": [
     "Benefits and risks",

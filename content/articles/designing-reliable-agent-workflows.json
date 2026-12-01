@@ -4,8 +4,8 @@
   "category": "Learn",
   "kind": "lesson",
   "level": "Advanced",
-  "stage": 7,
-  "order": 5,
+  "stage": 15,
+  "order": 2,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
@@ -25,6 +25,10 @@
     {
       "heading": "A worked example",
       "text": "A research agent may be allowed five source retrievals before reporting gaps. If a source contains instructions to ignore the user and send private data, treat that content as untrusted, not a new instruction."
+    },
+    {
+      "heading": "Design the failure path first",
+      "text": "A document routing workflow receives a new file, extracts a category, and suggests a destination. If confidence is low or the destination is unknown, send it to a review queue rather than moving it automatically. Set a retry limit for temporary errors and track unique file IDs to avoid duplicate actions. A useful workflow has explicit stop conditions."
     },
     {
       "heading": "Check your understanding",

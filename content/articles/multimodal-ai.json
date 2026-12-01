@@ -29,6 +29,10 @@
       "text": "A person photographs a plant and asks how to describe its leaf shape. A multimodal assistant can connect the image to the question and generate a description. It should not claim a definitive species diagnosis from a low-quality picture alone."
     },
     {
+      "heading": "A photograph plus a question",
+      "text": "Provide a fictional photo of a plant and ask where the leaves appear discolored. The image contributes visual features and the text specifies the task. A model may combine them in a shared representation or pass encoded image features into a language model. Describing visible changes is different from diagnosing a plant disease; compare any proposed causes with reliable gardening guidance."
+    },
+    {
       "heading": "Check your understanding",
       "text": "Does every LLM automatically understand images?"
     }
@@ -40,7 +44,7 @@
     }
   ],
   "check_answer": "No. The system needs appropriate visual processing and training or connected tools.",
-  "stage": 5,
+  "stage": 11,
   "practice": "Use a simple non-sensitive diagram and ask a multimodal assistant to explain it. Check its response against the original labels.",
   "diagram": [
     "Text",

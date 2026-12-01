@@ -4,8 +4,8 @@
   "category": "Learn",
   "kind": "lesson",
   "level": "Intermediate",
-  "stage": 5,
-  "order": 7,
+  "stage": 10,
+  "order": 2,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
@@ -24,6 +24,10 @@
     {
       "heading": "A worked example",
       "text": "A tutorial shows a person assembling a chair. A model can summarize visible steps, but if a crucial screw placement occurs between sampled frames it may miss it. A generated video can show inconsistent object shapes from frame to frame."
+    },
+    {
+      "heading": "Motion changes the question",
+      "text": "A still frame of a cyclist near a junction cannot reliably tell whether they are moving toward or away from it. A sequence of frames can provide motion clues and order events. A video model may process sampled frames, clips or audio together. If sampling misses a brief action, the model may not report it. For important timelines, check the original frames and timestamps."
     },
     {
       "heading": "Check your understanding",

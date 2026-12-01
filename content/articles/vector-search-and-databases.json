@@ -4,8 +4,8 @@
   "category": "Learn",
   "kind": "lesson",
   "level": "Intermediate",
-  "stage": 6,
-  "order": 2,
+  "stage": 12,
+  "order": 1,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
@@ -26,6 +26,10 @@
       "text": "A search for “holiday cancellation” might find a policy titled “trip refund rules”. Keyword search is useful for exact invoice numbers. Combining both can help find the right record."
     },
     {
+      "heading": "A search without exact wording",
+      "text": "A query about returning an item might retrieve a passage titled refund policy even if the exact words differ. An embedding model maps both query and passages to vectors. The index finds nearby vectors; metadata can filter by store, date or access rights. Similarity does not prove the passage answers the question, so inspect the retrieved text."
+    },
+    {
       "heading": "Check your understanding",
       "text": "Does a close vector match guarantee the passage answers the question?"
     }
@@ -42,6 +46,10 @@
     "Ranked candidates"
   ],
   "sources": [
+    {
+      "label": "IBM — vector databases for RAG",
+      "url": "https://www.ibm.com/think/topics/rag-vector-database"
+    },
     {
       "label": "Further reading — technical and educational background",
       "url": "https://www.ibm.com/think/topics/retrieval-augmented-generation"

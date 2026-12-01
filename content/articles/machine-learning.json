@@ -4,7 +4,7 @@
   "category": "Learn",
   "kind": "lesson",
   "level": "Intermediate",
-  "order": 3,
+  "order": 2,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
@@ -27,6 +27,10 @@
     {
       "heading": "A worked example",
       "text": "A spam filter can learn from labeled messages (supervised). Grouping unlabeled songs by audio features is an unsupervised task. An agent learning a game strategy from wins and losses is a reinforcement learning example. Predicting missing words can provide self-supervised training signals."
+    },
+    {
+      "heading": "Choose an approach for a library",
+      "text": "With labeled book reviews, supervised learning can predict sentiment. With unlabeled reviews, clustering might find recurring themes, though humans need to interpret the groups. A system learning how to recommend activities from rewards might use reinforcement learning if repeated decisions and consequences matter. These are different problem setups rather than three interchangeable techniques."
     },
     {
       "heading": "Check your understanding",

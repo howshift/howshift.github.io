@@ -29,18 +29,30 @@
       "text": "Consider “The trophy did not fit in the suitcase because it was too small.” To interpret “it”, the model needs contextual clues. The word small makes suitcase a plausible referent. Different context can change the interpretation."
     },
     {
+      "heading": "Queries, keys and values",
+      "text": "In a simplified attention operation, each position produces a query vector, key vector and value vector using learned transformations. The query is compared with keys; normalized scores determine how much of each value contributes to the resulting representation. Multiple heads can learn different relationships. These are numerical operations, not conscious decisions."
+    },
+    {
+      "heading": "A sentence with two possible referents",
+      "text": "In “The trophy did not fit into the suitcase because it was too large,” the word it relates to other words in the sentence. Attention is one way a network can combine information from multiple positions. Attention weights alone are not a reliable explanation of the final prediction, because other heads, layers and operations contribute too."
+    },
+    {
+      "heading": "Generation and masking",
+      "text": "Many language generators use causal masking: a position may attend to earlier tokens but not future tokens during ordinary next-token training or generation. Encoder models can instead use bidirectional context for tasks such as classification. Position information helps the network distinguish sequences containing the same words in a different order."
+    },
+    {
       "heading": "Check your understanding",
       "text": "Is attention the entire transformer?"
     }
   ],
   "sources": [
     {
-      "label": "Further reading — technical and educational background",
+      "label": "Hugging Face — Transformer architecture",
       "url": "https://huggingface.co/learn/llm-course/chapter1/4"
     }
   ],
   "check_answer": "No. Transformers also contain other transformations, normalization, residual paths and position information.",
-  "stage": 4,
+  "stage": 7,
   "practice": "Change “small” to “large” in that sentence. Explain why a reader might choose a different referent. This demonstrates why context matters, not a measurement of actual attention weights.",
   "diagram": [
     "Token vectors",

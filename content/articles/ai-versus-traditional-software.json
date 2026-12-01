@@ -29,6 +29,10 @@
       "text": "A shopping site can calculate order totals with exact arithmetic while using a learned recommendation model to suggest products. A chatbot can draft an answer but call a calculator when exact arithmetic is needed."
     },
     {
+      "heading": "Compare two receipt processors",
+      "text": "A rule-based program might search each line for the word TOTAL and read the next number. It works on receipts with that exact format but breaks when the label changes. A learned document model might recognize total amounts across several layouts, but it can misread digits. A combined system can extract candidate values with AI and verify the arithmetic using ordinary software. Use rules for exact, stable constraints and learned models where inputs vary."
+    },
+    {
       "heading": "Check your understanding",
       "text": "Which approach is best for calculating a known sales tax rate?"
     }

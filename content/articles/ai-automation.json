@@ -4,7 +4,7 @@
   "category": "Learn",
   "kind": "lesson",
   "level": "Advanced",
-  "order": 4,
+  "order": 3,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
@@ -29,6 +29,10 @@
       "text": "A fictional inbox workflow classifies incoming customer emails, drafts a reply and sends the draft to a person for approval. The classification can be AI-driven while the approval and delivery are controlled by software."
     },
     {
+      "heading": "When ordinary automation is enough",
+      "text": "If invoices always arrive with a standard filename, a simple rule can move them into folders without an AI model. If filenames are inconsistent, an AI classifier could suggest a category, followed by a deterministic rule for allowed destinations. The most reliable design may combine ordinary software and AI rather than using AI for every step."
+    },
+    {
       "heading": "Check your understanding",
       "text": "Which part should enforce whether an email may be sent?"
     }
@@ -40,7 +44,7 @@
     }
   ],
   "check_answer": "A trusted workflow or service should enforce sending permissions, not the generated draft.",
-  "stage": 7,
+  "stage": 16,
   "practice": "Map a daily repetitive task. Identify the trigger, decision points, actions, approval and failure path.",
   "diagram": [
     "Trigger",

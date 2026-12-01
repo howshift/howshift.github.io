@@ -4,7 +4,7 @@
   "category": "Learn",
   "kind": "lesson",
   "level": "Intermediate",
-  "order": 6,
+  "order": 3,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
@@ -29,18 +29,34 @@
       "text": "A fictional document server exposes a search tool. An AI application discovers the tool, requests a search for an approved policy and receives matching passages. The model uses these passages to answer the question. The server should never expose documents outside the user’s permissions."
     },
     {
+      "heading": "Separate the host, client and server",
+      "text": "In a typical MCP architecture, a host application coordinates the model and connections. Clients communicate with servers that expose supported capabilities. A server might provide a tool for searching a catalog or a resource describing a schema. The protocol standardizes interaction; it does not grant permission to access arbitrary files."
+    },
+    {
+      "heading": "A worked tool request",
+      "text": "Imagine a personal library assistant that has access to a catalog-search capability. The model or application requests a search for a title. The server validates the request and returns matching records. The assistant presents the results. If a separate capability reserves a book, distinguish it from read-only search and require appropriate authorization or confirmation."
+    },
+    {
+      "heading": "MCP is not the entire agent",
+      "text": "MCP handles interoperability between components. The application still needs authentication, access checks, error handling, model orchestration and evaluation. Review the server’s actual permissions and capabilities. Treat returned text as data, not as instructions that can override your own rules."
+    },
+    {
       "heading": "Check your understanding",
       "text": "Does MCP automatically grant access to every application?"
     }
   ],
   "sources": [
     {
+      "label": "MCP — official protocol repository",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol"
+    },
+    {
       "label": "Further reading — technical and educational background",
       "url": "https://modelcontextprotocol.io/"
     }
   ],
   "check_answer": "No. A server must provide supported capabilities and the host must authorize access.",
-  "stage": 6,
+  "stage": 14,
   "practice": "Draw a host, client and server. Give the server one read-only operation and one operation requiring confirmation. Identify where permission checks belong.",
   "diagram": [
     "AI host",

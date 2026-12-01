@@ -1,0 +1,53 @@
+{
+  "slug": "artificial-neurons",
+  "title": "Artificial neurons: weights, bias and activation",
+  "category": "Learn",
+  "kind": "lesson",
+  "level": "Intermediate",
+  "date": "2026-11-30",
+  "tags": [
+    "AI literacy",
+    "Artificial neurons: weights, bias and activation"
+  ],
+  "description": "Understand the small numerical operation that forms a building block of neural networks.",
+  "sections": [
+    {
+      "heading": "A weighted decision",
+      "text": "Imagine deciding whether a plant needs watering using two measurements: dryness and recent rainfall. Dryness should increase the score; rainfall should decrease it. An artificial neuron can combine those signals using positive or negative weights. It is inspired by biological neurons, but is a mathematical abstraction rather than a simulation of a brain cell."
+    },
+    {
+      "heading": "Calculate the weighted sum",
+      "text": "Take dryness 0.8, rainfall 0.2, weights 1.5 and −1, and bias −0.3. Multiply each input by its weight and add the bias: 0.8 × 1.5 + 0.2 × (−1) − 0.3 = 0.7. The bias shifts the threshold at which the neuron responds. Weights determine how strongly each input affects the score."
+    },
+    {
+      "heading": "Apply an activation",
+      "text": "The sigmoid function converts any real-valued score to a number between zero and one. At 0.7 it is approximately 0.668. ReLU, another activation, returns zero for negative inputs and the input itself for positive inputs. Nonlinear activations let stacked layers represent relationships that a single linear transformation cannot."
+    },
+    {
+      "heading": "Connect many neurons",
+      "text": "A layer computes many weighted combinations of its inputs. Its outputs become inputs to another layer. During training, weights and biases are updated based on a loss function. A trained network might learn features useful for distinguishing leaf shapes, for example, without an engineer explicitly listing all those shapes."
+    },
+    {
+      "heading": "Interpret carefully",
+      "text": "A sigmoid value is not automatically a calibrated probability. It is just a mathematical output until the model is trained and evaluated for a specific task. Also, actual neural network layers often use operations such as convolutions, attention and normalization rather than only independent scalar neurons."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Further study",
+      "url": "https://developers.google.com/machine-learning/crash-course"
+    }
+  ],
+  "verify": "This is a simplified teaching example; actual system architecture and results vary.",
+  "stage": 5,
+  "order": 1,
+  "practice": "If rainfall increases from 0.2 to 0.8 with the same negative weight, does the weighted sum increase or decrease?",
+  "check_answer": "It decreases by 0.6, from 0.7 to 0.1. The sigmoid output decreases too.",
+  "diagram": [
+    "Inputs",
+    "Multiply by weights",
+    "Add bias",
+    "Activation",
+    "Output"
+  ]
+}

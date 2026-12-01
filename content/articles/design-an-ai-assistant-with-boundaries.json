@@ -34,6 +34,10 @@
     {
       "heading": "Try a variation",
       "text": "Revise the instructions after each failure; require source references and a clear human handoff."
+    },
+    {
+      "heading": "A small assistant specification",
+      "text": "Goal: answer questions about a fictional library handbook. Inputs: handbook and user question. Allowed actions: retrieve passages and draft a referenced answer. Disallowed actions: access borrower records, change loans or invent policy. When evidence is missing: state that and suggest contacting the library. Test a normal loan question, an exception, a missing rule and a request for another borrower’s details."
     }
   ],
   "sources": [

@@ -1,4 +1,4 @@
-# howshift v12 editorial generation prompt
+# howshift v13 editorial generation prompt
 
 Write one original, publication-ready howshift guide or Academy lesson for curious people who may have no AI knowledge. The philosophy is “A new way to make things happen.” Use simple, human language. Avoid employer details, fabricated personal experiences, testimonials, results or statistics. Choose a specific task and start with a relatable situation. Explain the traditional approach and the new approach, give a specific copyable prompt, step-by-step guidance and a complete worked illustrative example (not a claim about actual tested output). Include meaningful verification, privacy or safety notes relevant to that particular task, and suggest a useful follow-up. Aim for 600–1,200 words for a substantial guide, but prioritize usefulness. Verify current product capabilities/prices from official sources and use only real source URLs. Do not imply an AI assistant has performed an action or tested a tool when it has not.
 
@@ -27,6 +27,9 @@ Return exactly one valid JSON object, with no markdown fences or commentary. Sav
 }
 ```
 
-Replace the example URL with a real verified source; omit unsupported claims. Categories: Home, Education, Finance, Work, Travel, Wellness, Shopping, Creativity, Innovation, Business, Technology. For an Academy lesson, set category Learn, kind lesson, stage 1–6 (beginner, effective user, model concepts, connected AI, agents, building), order (unique desired sequence), check_answer, sections, sources, verify, description, title, slug, date, level and tags. Include a plain-English explanation, concrete example, practice question and answer. A project guide uses the tag `project` and includes prerequisites, numbered setup instructions, expected result and tests. A guide automatically appears in the Prompt Library; do not publish separate duplicate prompt files.
+Replace the example URL with a real verified source; omit unsupported claims. Categories: Home, Education, Finance, Work, Travel, Wellness, Shopping, Creativity, Innovation, Business, Technology. For an Academy lesson, set category Learn, kind lesson, stage 1–18 (use the exact module list in scripts/academy.py; pick an appropriate module), order (unique desired sequence), check_answer, sections, sources, verify, description, title, slug, date, level and tags. Include a plain-English explanation, concrete example, practice question and answer. A project guide uses the tag `project` and includes prerequisites, numbered setup instructions, expected result and tests. A guide automatically appears in the Prompt Library; do not publish separate duplicate prompt files.
 
 Review the JSON, claims, examples and source URLs. Commit one file, push, check the GitHub Actions build, then inspect the published page. Never paste private keys or confidential information.
+
+
+For deeper lessons, aim to explain the mechanism, a worked example, practical implications and limitations. Use 600–1,200 words when warranted, but avoid filler. Add references specific to the topic. For practical guides supply a complete usable sample output, not merely a description.

@@ -4,7 +4,7 @@
   "category": "Learn",
   "kind": "lesson",
   "level": "Intermediate",
-  "order": 10,
+  "order": 3,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
@@ -29,6 +29,10 @@
       "text": "A company might fine-tune a model to return a consistent category and JSON schema for fictional support requests. For a changing refund policy, supplying the latest authorized policy through retrieval may be preferable."
     },
     {
+      "heading": "A format adaptation example",
+      "text": "A team wants consistent summaries of fictional event reports. Start with a prompt and several examples. If repeated tests still show inconsistent formatting, fine-tuning on representative input-output pairs may be useful. Keep separate test examples and compare with the prompt-only baseline. For current dates and policies, retrieval usually offers more direct control over evidence than teaching facts through fine-tuning."
+    },
+    {
       "heading": "Check your understanding",
       "text": "Does fine-tuning guarantee reliable recall of changing facts?"
     }
@@ -40,7 +44,7 @@
     }
   ],
   "check_answer": "No. Use appropriate retrieval and verification for information that changes.",
-  "stage": 4,
+  "stage": 13,
   "practice": "Compare three strategies for a fictional club: write a clearer prompt, retrieve the current handbook, or train on example responses. Explain when each is useful.",
   "diagram": [
     "Pretrained model",

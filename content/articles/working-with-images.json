@@ -4,8 +4,8 @@
   "category": "Learn",
   "kind": "lesson",
   "level": "Beginner",
-  "stage": 2,
-  "order": 4,
+  "stage": 11,
+  "order": 2,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
@@ -25,6 +25,10 @@
     {
       "heading": "A worked example",
       "text": "A screenshot of a fictional spreadsheet can be used to explain column headings. A picture of a recipe card can be transcribed. If a number is ambiguous, ask the assistant to mark it rather than guess."
+    },
+    {
+      "heading": "A useful photograph review",
+      "text": "Take a non-sensitive image of a desk. Ask the assistant to list visible items, separate observations from suggestions, then propose ways to organize cables without purchasing anything. If it claims to see a device that is not present, correct it. For identifying small text or exact dimensions, use a close-up or measurement rather than relying on a guess."
     },
     {
       "heading": "Check your understanding",

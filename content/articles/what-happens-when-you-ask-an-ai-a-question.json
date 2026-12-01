@@ -4,7 +4,7 @@
   "category": "Learn",
   "kind": "lesson",
   "level": "Intermediate",
-  "order": 9,
+  "order": 1,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
@@ -29,6 +29,18 @@
       "text": "Ask “How many minutes are in two and a half hours?” The model may generate 150 directly, or an application may use a calculator. In a document question, a retrieval system might supply a relevant passage first. The visible interface can look similar even when the internal paths differ."
     },
     {
+      "heading": "The product is not just the model",
+      "text": "When you type a question, the application may assemble system instructions, conversation history and attachments. Some systems select tools or retrieve documents. The model receives the prepared context, not necessarily every piece of information you have ever shared. A context limit or application policy can determine what is included."
+    },
+    {
+      "heading": "Follow an example end to end",
+      "text": "Ask: Explain fractions to a child using pizza. The tokenizer converts the text to numerical IDs. The model processes the sequence and computes possible continuations. It may generate a sentence about dividing a pizza into equal slices. Each subsequent token depends on the available context and earlier output. A tool-enabled assistant could ask an external tool for a calculation, then use the returned result in another model call."
+    },
+    {
+      "heading": "Why the same question can yield different answers",
+      "text": "Sampling, model settings, hidden application instructions, retrieved evidence and available context can all change the response. Even deterministic configurations can differ between environments. To reproduce a result, record the model and settings, prompt, relevant source material and tool outputs where possible. A good evaluation uses multiple representative questions rather than a single impressive answer."
+    },
+    {
       "heading": "Check your understanding",
       "text": "Is a web search automatically performed for every AI question?"
     }
@@ -40,7 +52,7 @@
     }
   ],
   "check_answer": "No. Searching depends on the available tools, application and request.",
-  "stage": 4,
+  "stage": 8,
   "practice": "Sketch a chat pipeline with an optional search branch. Label which component retrieves evidence, which generates text and which displays it.",
   "diagram": [
     "Your message",

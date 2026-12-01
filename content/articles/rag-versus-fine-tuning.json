@@ -4,8 +4,8 @@
   "category": "Learn",
   "kind": "lesson",
   "level": "Intermediate",
-  "stage": 6,
-  "order": 8,
+  "stage": 13,
+  "order": 4,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
@@ -24,6 +24,14 @@
     {
       "heading": "A worked example",
       "text": "A fictional support assistant needs polite replies and a current returns policy. A prompt can specify tone, RAG can supply the policy, and fine-tuning might help consistent classification if testing shows it is needed."
+    },
+    {
+      "heading": "Choose by the nature of the problem",
+      "text": "If you want consistent output formatting, start with instructions and examples. If you need access to current internal documents, use authorized retrieval. If a repeated behavior cannot be achieved with prompting alone, fine-tuning may help, provided you have representative training examples and evaluation data. These techniques can be combined; none guarantees factual accuracy."
+    },
+    {
+      "heading": "A practical comparison",
+      "text": "A school assistant must follow a frequently changing calendar and write explanations at a grade-appropriate level. Retrieval can provide the latest approved calendar entries; prompts can specify vocabulary and age level. Fine-tuning might be considered for repeated response patterns, but storing calendar dates in model weights would be difficult to update and audit."
     },
     {
       "heading": "Check your understanding",

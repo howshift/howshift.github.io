@@ -4,7 +4,7 @@
   "category": "Learn",
   "kind": "lesson",
   "level": "Beginner",
-  "order": 4,
+  "order": 1,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
@@ -29,6 +29,10 @@
       "text": "A photo classifier can label a picture “cat”. A generative image system can create an illustration of a cat wearing a raincoat in a fictional garden. A language model can draft a description of that scene."
     },
     {
+      "heading": "Generate, classify or retrieve?",
+      "text": "Given a photo of a room, a classifier might identify furniture, a retrieval system might find similar decorating guides, and a generative system might propose a new room arrangement or create an illustrative image. Combining them is often useful. Ask which output you need before choosing a tool. The generated arrangement is a proposal, not a measured floor plan; confirm dimensions and safety requirements."
+    },
+    {
       "heading": "Check your understanding",
       "text": "How does generation differ from classification?"
     }
@@ -40,7 +44,7 @@
     }
   ],
   "check_answer": "Classification chooses a category; generation constructs content.",
-  "stage": 1,
+  "stage": 6,
   "practice": "Ask an assistant for three different short fictional invitations with the same date and location. Compare the wording while checking that the facts stay constant.",
   "diagram": [
     "Instructions",

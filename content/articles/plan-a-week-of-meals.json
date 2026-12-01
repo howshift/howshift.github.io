@@ -24,16 +24,28 @@
   ],
   "sections": [
     {
-      "heading": "Start with the situation",
-      "text": "Two adults, two children; five dinners; $90 budget; one vegetarian night; 30 minutes per meal."
+      "heading": "Start with your real week",
+      "text": "Suppose four people need dinner on five evenings. Monday and Thursday are busy, Wednesday is vegetarian, and you want to spend no more than $90 on groceries. The useful part of asking AI is not the list of recipes alone: it is the ability to design a plan around the same constraints and revise the plan when your calendar changes. Tell it which ingredients you already have, how many portions you need and which evenings are difficult."
     },
     {
-      "heading": "Make the approach work",
-      "text": "Start by marking the evenings when cooking is difficult. Reuse ingredients across two meals rather than repeating the same dinner. Ask for a consolidated list with quantities and a separate prep plan; treat $90 as a target, not a quoted price."
+      "heading": "Five dinners, one shopping trip",
+      "text": "Monday: chicken and vegetable rice, using 600 g chicken, 1½ cups dry rice, carrots and peas. Tuesday: tomato pasta with 400 g dry pasta, canned tomatoes and carrots. Wednesday: red lentil soup with 250 g dry lentils, onions and toast. Thursday: chicken wraps with 600 g chicken, eight wraps and salad. Friday: vegetable egg fried rice with 1½ cups dry rice, four eggs and remaining vegetables. Adjust portions for your household; these are illustrative starting quantities, not a tested recipe."
     },
     {
-      "heading": "Try a variation",
-      "text": "Swap Wednesday with Friday and ask for a revised list that uses the same groceries. Check actual prices and safe storage or freezing times."
+      "heading": "Shopping list for the example",
+      "text": "Protein: 1.2 kg chicken and four eggs. Produce: a bag of carrots, three onions, salad vegetables and a bag of frozen peas or mixed vegetables. Pantry: three cups dry rice, 400 g pasta, 250 g red lentils, two cans tomatoes, eight wraps and bread. Check cooking oil, spices, salt and condiments already in the kitchen. Add quantities to a real store cart to verify the budget; do not treat the $90 target as a price quote."
+    },
+    {
+      "heading": "Prep without cooking everything at once",
+      "text": "Wash and chop sturdy vegetables in advance, label portions and plan which ingredients are used each night. Keep raw chicken separate from ready-to-eat ingredients. Freeze portions that will not be used within safe storage limits, and follow official guidance for cooling and reheating rice and other leftovers. Ask the assistant to revise the plan if you only have 20 minutes on Thursday."
+    },
+    {
+      "heading": "Make the result fit your family",
+      "text": "Ask for alternatives when an ingredient is expensive, unavailable or not suitable for a dietary preference. Then ask for a revised consolidated grocery list, not a separate list for each recipe. If you have a vegetarian or allergy-related requirement, specify it explicitly and confirm actual labels and cross-contact risks yourself."
+    },
+    {
+      "heading": "Use a follow-up conversation",
+      "text": "Try: Wednesday is now a busy evening. Move the soup to Tuesday, keep one vegetarian dinner, and reuse the same ingredients wherever possible. Show only the changes to the shopping list. This illustrates the strength of conversational planning: you can revise a specific constraint rather than starting from scratch."
     }
   ],
   "sources": [
@@ -42,5 +54,5 @@
       "url": "https://ai.google/learn-ai-skills/"
     }
   ],
-  "example_output": "Monday: chicken and rice; Tuesday: tomato pasta with carrots; Wednesday: lentil soup and toast; Thursday: chicken wraps using refrigerated leftovers; Friday: vegetable egg fried rice. Group shopping into produce, protein, pantry and dairy; check the pantry before buying."
+  "example_output": "Monday — chicken and rice; Tuesday — tomato pasta; Wednesday — lentil soup; Thursday — chicken wraps; Friday — vegetable egg fried rice. The quantities and shopping list above make this an editable example. Confirm current prices, food safety and individual portions."
 }

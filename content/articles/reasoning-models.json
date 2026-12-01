@@ -29,6 +29,10 @@
       "text": "A scheduling problem may require comparing constraints before producing a timetable. A system that checks conflicts and uses a calculator can produce a more reliable schedule than a single unverified draft."
     },
     {
+      "heading": "A task with several constraints",
+      "text": "Ask an assistant to choose among three train routes with fictional departure times, transfer requirements and a fixed budget. A useful reasoning approach keeps constraints explicit, compares candidates and checks arithmetic. Some models are trained or configured to spend more computation on difficult problems. Verify the result against the given constraints rather than assuming that a longer response is a better answer."
+    },
+    {
       "heading": "Check your understanding",
       "text": "Does more reasoning computation guarantee a correct answer?"
     }
@@ -40,7 +44,7 @@
     }
   ],
   "check_answer": "No. Verify the result against the problem requirements.",
-  "stage": 4,
+  "stage": 7,
   "practice": "Give an assistant a fictional schedule with three appointments and ask for a valid timetable plus a list of constraints it checked.",
   "diagram": [
     "Problem",

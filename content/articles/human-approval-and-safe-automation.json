@@ -4,7 +4,7 @@
   "category": "Learn",
   "kind": "lesson",
   "level": "Advanced",
-  "order": 6,
+  "order": 3,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
@@ -28,6 +28,10 @@
       "text": "An email assistant drafts a response, shows the recipient and content, and requests approval before sending. If the recipient changes afterward, the workflow should request fresh approval."
     },
     {
+      "heading": "Approval must be meaningful",
+      "text": "A draft email assistant can summarize a fictional customer request and prepare a response. Before sending, display the recipient, subject and complete body. Approval must refer to the actual action and content. If anything changes after review, request approval again where appropriate. Keep unnecessary write access disabled."
+    },
+    {
       "heading": "Check your understanding",
       "text": "Does asking the model to be careful replace an authorization check?"
     }
@@ -39,7 +43,7 @@
     }
   ],
   "check_answer": "No. The application and external service must enforce the boundary.",
-  "stage": 7,
+  "stage": 15,
   "practice": "For a fictional shopping assistant, identify actions that can run automatically and actions requiring explicit confirmation.",
   "diagram": [
     "Draft action",

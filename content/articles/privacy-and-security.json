@@ -29,6 +29,10 @@
       "text": "Replace names and account numbers in a fictional invoice before asking for a summary. Do not upload a real confidential document unless the chosen service is authorized for that use."
     },
     {
+      "heading": "Use a synthetic version first",
+      "text": "A draft document might contain names, addresses and account numbers. Replace these with fictional placeholders before asking an assistant to improve the writing. Remove hidden metadata if uploading a file, and review the service’s current data policies and your organization’s rules. Redaction reduces exposure but does not automatically make every upload safe."
+    },
+    {
       "heading": "Check your understanding",
       "text": "Is hiding a secret in browser JavaScript secure?"
     }
@@ -40,7 +44,7 @@
     }
   ],
   "check_answer": "No. Anyone receiving the code may be able to inspect it.",
-  "stage": 8,
+  "stage": 18,
   "practice": "Review a sample prompt and remove sensitive details that are not needed to accomplish the task.",
   "diagram": [
     "Minimize data",

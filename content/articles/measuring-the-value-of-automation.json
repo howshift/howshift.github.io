@@ -4,8 +4,8 @@
   "category": "Learn",
   "kind": "lesson",
   "level": "Advanced",
-  "stage": 7,
-  "order": 9,
+  "stage": 17,
+  "order": 4,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
@@ -25,6 +25,10 @@
     {
       "heading": "A worked example",
       "text": "A fictional process takes ten minutes per request. An AI-assisted draft takes three minutes plus two minutes of review, saving five minutes per successful request before maintenance. If many drafts require rework, the average saving may be lower."
+    },
+    {
+      "heading": "Calculate a realistic baseline",
+      "text": "Suppose a task takes ten minutes and happens twelve times a week. That is 120 minutes of baseline work. If automation plus review takes four minutes each time, the gross saving is 72 minutes per week. Subtract setup, maintenance and exceptions when evaluating total value. Verify quality has not declined; time saved is not the only measure."
     },
     {
       "heading": "Check your understanding",

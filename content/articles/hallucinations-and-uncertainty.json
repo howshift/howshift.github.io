@@ -29,6 +29,10 @@
       "text": "An assistant gives a plausible opening time for a fictional museum despite receiving no schedule. A more reliable response would identify the missing information and recommend checking the official listing."
     },
     {
+      "heading": "Check a plausible source reference",
+      "text": "Ask an assistant to summarize a fictional handbook and identify the section supporting each rule. A fluent answer citing section 8 is not reliable if the document contains only five sections. Open the cited passage and check that it supports the claim. If evidence is missing, ask the assistant to state that rather than guessing."
+    },
+    {
       "heading": "Check your understanding",
       "text": "Does confident wording prove accuracy?"
     }
@@ -40,7 +44,7 @@
     }
   ],
   "check_answer": "No. Evidence and independent checks matter more than confidence.",
-  "stage": 8,
+  "stage": 18,
   "practice": "Ask a question about a fictional organization without providing its policy. Then provide a short policy and ask the same question with source references.",
   "diagram": [
     "Question",

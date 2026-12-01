@@ -4,7 +4,7 @@
   "category": "Learn",
   "kind": "lesson",
   "level": "Beginner",
-  "order": 6,
+  "order": 1,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
@@ -28,6 +28,10 @@
       "text": "To compare a pair of laptops, you might use official specifications as sources, a spreadsheet for costs and an assistant to organize trade-offs. Each tool serves a different purpose."
     },
     {
+      "heading": "Start with the output",
+      "text": "If you need a simple budget total, use a calculator. If you need to understand a long document, look for a source-grounded document assistant. If you need a recurring integration, a workflow tool may fit. Compare the options using the same sample task, expected output, privacy constraints and total cost. Do not choose solely by model popularity."
+    },
+    {
       "heading": "Check your understanding",
       "text": "Does a bigger model always mean a better product for a task?"
     }
@@ -39,7 +43,7 @@
     }
   ],
   "check_answer": "No. Fit, accuracy, costs, tools and privacy requirements matter.",
-  "stage": 2,
+  "stage": 17,
   "practice": "Pick a real task and write down the desired output, required sources, privacy constraints and whether the result needs exact calculation.",
   "diagram": [
     "Task",

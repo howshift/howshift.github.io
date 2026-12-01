@@ -29,6 +29,10 @@
       "text": "A trained translation model can translate a new sentence without updating its weights. A developer who adapts the model using a new dataset is performing another training stage, not merely inference."
     },
     {
+      "heading": "One model, two kinds of operation",
+      "text": "A classifier learns from labeled fruit images during training. After training, inference feeds a previously unseen image into the learned model and produces scores. Ordinary inference does not update model parameters just because a user corrects a response. Some systems separately store feedback or use it for later training under their policies. Distinguish the current model computation from those application processes."
+    },
+    {
       "heading": "Check your understanding",
       "text": "Does every chat message alter the model weights immediately?"
     }
@@ -40,7 +44,7 @@
     }
   ],
   "check_answer": "No. Ordinary inference uses the current model. A provider may separately use eligible data for future training depending on its policies.",
-  "stage": 4,
+  "stage": 7,
   "practice": "Draw two flows: data → training → saved model, and new question → saved model → answer. Mark where parameter updates occur.",
   "diagram": [
     "Training data",

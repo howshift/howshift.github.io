@@ -5,7 +5,7 @@
   "kind": "lesson",
   "level": "Intermediate",
   "stage": 3,
-  "order": 8,
+  "order": 3,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
@@ -24,6 +24,10 @@
     {
       "heading": "A worked example",
       "text": "A robot in a simulated maze receives a reward for reaching an exit and a cost for unnecessary moves. It may explore alternative routes and gradually learn a useful strategy. An overly simplistic reward might encourage an unintended shortcut."
+    },
+    {
+      "heading": "An agent in a small maze",
+      "text": "A robot can move left or right in a grid. Each move costs one point, reaching the goal earns ten points, and an obstacle ends the attempt. A policy maps states to actions. Exploration tries alternative paths; exploitation follows a currently promising path. If the reward is designed poorly, the agent may optimize an unintended behavior. In real systems, safe exploration and clearly defined success matter."
     },
     {
       "heading": "Check your understanding",

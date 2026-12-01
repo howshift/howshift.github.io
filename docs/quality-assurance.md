@@ -1,9 +1,15 @@
-# Version 12 release checks
+# Version 13 quality assurance
 
-Passed: static build (155 pages, 121 articles, 59 guides, 62 lessons), 8,262 local link and asset references, duplicate HTML IDs, RSS and sitemap XML parsing, JavaScript syntax checks. All 46 original Academy lessons rewritten; 16 additional lessons. All original Version 11 article slugs preserved.
+## Passed
 
-Chromium rendered-page checks passed: suggestion selection, form action and method, five simulated URL queries (empty, meals, vacation, unmatched, RAG), result links, eight modules, 62 lessons, knowledge-check reveal, 390px and 768px no horizontal overflow, no uncaught JS errors in these checks. Query parameters were injected in the test harness only.
+- Build: 178 HTML pages, 124 articles (59 practical guides and 65 lessons), 18 module pages, 105 glossary entries.
+- All 121 prior article filenames preserved.
+- Static link/asset checks and duplicate HTML IDs, RSS and sitemap XML parsing; JavaScript syntax checks.
+- Chromium rendering with stylesheet and JS inlined from generated assets: topic chip selection, native GET form configuration, simulated empty/family meals/vacation/unknown/RAG URL queries, relevant result links.
+- 18 dashboard cards; module lesson list, review-question reveal, glossary filtering, current-lesson sidebar.
+- Five new interactive demonstrations: conversation stepping; neuron weighted sum 0.700 and sigmoid 0.668; one training step weight 3.800 and loss 0.360; toggling pixels; retrieval no-evidence fallback.
+- Desktop 1440px and mobile/tablet 390/768px overflow checks on selected pages; dropdown and mobile menu controls.
 
-Not verified: actual browser navigation (administrator policy blocked navigation to the test origin), live GitHub deployment, cross-page persistence, clipboard, comprehensive accessibility, full factual audit. The 17 tools and ten Lab experiments are inherited unchanged, not comprehensively retested in this release.
+## Limitations
 
-Run `python3 scripts/build.py` and `python3 scripts/test.py`. Optional browser tests: `scripts/browser-v12-test.py` (requires navigation allowed) and `scripts/render-v12-test.py` (inlined rendering).
+The environment blocks direct browser navigation (ERR_BLOCKED_BY_ADMINISTRATOR), including file URLs. Rendered-page tests use page.set_content and inlined assets; they do not verify real navigation, clipboard access or cross-page storage persistence. The browser test for actual navigation is provided to run independently on a permitted browser. The existing 17 tools and ten Lab demos were retained but not fully regression-tested here. Live GitHub Pages deployment, Cloudflare analytics, external links and comprehensive accessibility and performance audits were not performed. Some lessons and many guides remain short; further subject-specific editorial review is needed. No mandatory paid APIs or hosting are required under normal GitHub Pages free-plan usage.

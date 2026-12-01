@@ -29,6 +29,10 @@
       "text": "Weak: “Make a plan.” Stronger: “Create a five-day beginner study plan for fractions, 15 minutes a day, with one example and two practice questions per session. Put answers at the end.” The stronger prompt removes ambiguity."
     },
     {
+      "heading": "The four useful ingredients",
+      "text": "A request for a presentation improves when it specifies the goal, audience, source material and output format. Try: Create a six-slide outline for a ten-minute community workshop; audience has no AI experience; use only the supplied notes; each slide has a title and two talking points. Compare with make a presentation. Clear instructions reduce ambiguity rather than guarantee correctness."
+    },
+    {
       "heading": "Check your understanding",
       "text": "What is missing from “Write something good”?"
     }
@@ -40,7 +44,7 @@
     }
   ],
   "check_answer": "The goal, audience, constraints and desired output are unclear.",
-  "stage": 2,
+  "stage": 13,
   "practice": "Write a prompt for planning an imaginary family picnic. Add time, budget, dietary needs and the format you want. Compare the original and revised requests.",
   "diagram": [
     "Task",

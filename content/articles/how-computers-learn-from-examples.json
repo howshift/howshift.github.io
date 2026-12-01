@@ -28,6 +28,10 @@
       "text": "Suppose a model learns to recognize ripe fruit using color and firmness. If every ripe example is yellow, it might mistakenly reject ripe red fruit. More representative data can help it learn a less brittle relationship."
     },
     {
+      "heading": "A tiny learning example",
+      "text": "Suppose examples show three notebooks cost $12 and five cost $20. A model with prediction = quantity × weight can learn a weight close to 4 by reducing error. It then predicts seven notebooks cost $28. This works because the new example follows the same relationship. A bulk discount or tax changes the relationship; adding examples and relevant features would help the model represent those cases."
+    },
+    {
       "heading": "Check your understanding",
       "text": "Why keep some examples out of training?"
     }

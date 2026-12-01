@@ -1,0 +1,527 @@
+[
+  [
+    "Activation function",
+    "A mathematical transformation applied to a neuron's weighted sum.",
+    "artificial-neurons"
+  ],
+  [
+    "Agent",
+    "A system that selects actions to pursue a goal using information and available tools.",
+    "ai-agents"
+  ],
+  [
+    "Agentic AI",
+    "AI systems designed to pursue goals through decisions, actions and feedback, within defined limits.",
+    "agentic-ai"
+  ],
+  [
+    "Algorithm",
+    "A defined method for carrying out a computation or solving a problem.",
+    "ai-versus-traditional-software"
+  ],
+  [
+    "API",
+    "An interface that lets software request information or actions from another system.",
+    "connecting-ai-to-applications"
+  ],
+  [
+    "Artificial intelligence",
+    "Computing systems that perform tasks associated with intelligence, such as recognizing patterns or generating language.",
+    "what-is-artificial-intelligence"
+  ],
+  [
+    "Attention",
+    "A learned numerical operation for combining information across positions in a sequence.",
+    "transformers-and-attention"
+  ],
+  [
+    "Backpropagation",
+    "A method for calculating gradients through a network so parameters can be updated.",
+    "gradient-descent"
+  ],
+  [
+    "Bias (fairness)",
+    "Systematic differences or distortions that can disadvantage groups or misrepresent situations.",
+    "bias-and-limitations"
+  ],
+  [
+    "Bias (parameter)",
+    "An adjustable offset added to a weighted sum.",
+    "artificial-neurons"
+  ],
+  [
+    "Binary classification",
+    "Choosing or scoring one of two possible classes.",
+    "classification-and-prediction"
+  ],
+  [
+    "Chunk",
+    "A passage or other segment of a larger document used for retrieval.",
+    "chunking-and-retrieval"
+  ],
+  [
+    "Classification",
+    "Predicting a category or a score for a category.",
+    "classification-and-prediction"
+  ],
+  [
+    "Computer vision",
+    "Methods for processing visual data to recognize, locate or describe content.",
+    "computer-vision"
+  ],
+  [
+    "Context window",
+    "The amount of input and generated information a model can process within its context limits.",
+    "context-windows"
+  ],
+  [
+    "Convolution",
+    "A mathematical operation that applies a filter across nearby positions, often used for image features.",
+    "computer-vision"
+  ],
+  [
+    "Corpus",
+    "A collection of documents or other language data.",
+    "large-language-models"
+  ],
+  [
+    "Cosine similarity",
+    "A measure of similarity based on the angle between two nonzero vectors.",
+    "embeddings"
+  ],
+  [
+    "Data",
+    "Recorded information used as input, examples or evidence.",
+    "data-features-labels"
+  ],
+  [
+    "Data leakage",
+    "Information entering training or evaluation that would not be available in real use, producing misleading results.",
+    "data-quality-and-splits"
+  ],
+  [
+    "Dataset",
+    "An organized collection of examples.",
+    "data-quality-and-splits"
+  ],
+  [
+    "Decoding",
+    "The process of choosing output tokens from model predictions.",
+    "sampling-and-temperature"
+  ],
+  [
+    "Deep learning",
+    "Machine learning using neural networks with multiple computational layers.",
+    "deep-learning-and-neural-networks"
+  ],
+  [
+    "Diffusion model",
+    "A generative model often trained to reverse a process that gradually adds noise to data.",
+    "image-generation-and-diffusion"
+  ],
+  [
+    "Embedding",
+    "A numerical vector representing an item in a way that may preserve useful relationships.",
+    "embeddings"
+  ],
+  [
+    "Encoder",
+    "A model component that transforms inputs into representations used by later computations.",
+    "computer-vision"
+  ],
+  [
+    "Evaluation",
+    "Measuring whether a model or system performs its intended task under relevant conditions.",
+    "ai-system-evaluation"
+  ],
+  [
+    "Feature",
+    "An input characteristic or representation useful for a prediction.",
+    "data-features-labels"
+  ],
+  [
+    "Few-shot prompting",
+    "Providing a small number of examples in the prompt to demonstrate the desired behavior.",
+    "prompt-engineering"
+  ],
+  [
+    "Fine-tuning",
+    "Further training a pretrained model on selected data to adapt its behavior.",
+    "fine-tuning"
+  ],
+  [
+    "Foundation model",
+    "A broadly trained model that can be adapted to multiple downstream tasks.",
+    "large-language-models"
+  ],
+  [
+    "Generalization",
+    "A model's ability to perform on relevant examples it has not seen during training.",
+    "model-evaluation-and-test-sets"
+  ],
+  [
+    "Generative AI",
+    "Models and systems that produce new content such as text, images or audio.",
+    "generative-ai"
+  ],
+  [
+    "Gradient",
+    "A quantity describing how a function changes with its parameters.",
+    "gradient-descent"
+  ],
+  [
+    "Gradient descent",
+    "Updating parameters in a direction intended to reduce an objective such as loss.",
+    "gradient-descent"
+  ],
+  [
+    "Grounding",
+    "Connecting a generated response to relevant provided evidence or external information.",
+    "retrieval-augmented-generation"
+  ],
+  [
+    "Guardrail",
+    "A constraint or control intended to reduce unwanted behavior.",
+    "human-approval-and-safe-automation"
+  ],
+  [
+    "Hallucination",
+    "A generated claim or detail that is unsupported or false, despite sounding plausible.",
+    "hallucinations-and-uncertainty"
+  ],
+  [
+    "Human-in-the-loop",
+    "A design where a person reviews, approves or supplies input at specific stages.",
+    "human-approval-and-safe-automation"
+  ],
+  [
+    "Hyperparameter",
+    "A setting chosen for training or model use, rather than directly learned as a model parameter.",
+    "gradient-descent"
+  ],
+  [
+    "Inference",
+    "Running a trained model on input to produce output.",
+    "training-and-inference"
+  ],
+  [
+    "Input",
+    "Information supplied to a computation or model.",
+    "data-features-labels"
+  ],
+  [
+    "Instruction tuning",
+    "Training a model on instruction-response examples or related objectives to improve task-following behavior.",
+    "large-language-models"
+  ],
+  [
+    "Label",
+    "A target category or value supplied with a supervised training example.",
+    "data-features-labels"
+  ],
+  [
+    "Latency",
+    "Time taken to produce a response or complete an operation.",
+    "small-language-models"
+  ],
+  [
+    "Learning rate",
+    "A setting controlling the scale of parameter updates during training.",
+    "gradient-descent"
+  ],
+  [
+    "LLM (large language model)",
+    "A language model with a large learned parameter set, used for language-processing tasks.",
+    "large-language-models"
+  ],
+  [
+    "Logit",
+    "An unnormalized numerical score, often converted to a probability distribution.",
+    "large-language-models"
+  ],
+  [
+    "Loss",
+    "A numerical measure of prediction error or another training objective.",
+    "gradient-descent"
+  ],
+  [
+    "Machine learning",
+    "Methods for fitting models using data rather than hand-writing every decision rule.",
+    "machine-learning"
+  ],
+  [
+    "MCP (Model Context Protocol)",
+    "An open protocol for connecting AI applications with tools and resources.",
+    "model-context-protocol"
+  ],
+  [
+    "Memory",
+    "Stored or retrieved information made available in later interactions, depending on the application.",
+    "ai-memory"
+  ],
+  [
+    "Model",
+    "A computational representation or learned function that transforms inputs into outputs.",
+    "what-is-artificial-intelligence"
+  ],
+  [
+    "Model weights",
+    "Learned numerical parameters that influence a model's computations.",
+    "training-and-inference"
+  ],
+  [
+    "Multi-agent system",
+    "A system coordinating multiple agents or agent-like components.",
+    "multi-agent-systems"
+  ],
+  [
+    "Multimodal AI",
+    "Systems that process or generate more than one type of data, such as text and images.",
+    "multimodal-ai"
+  ],
+  [
+    "Neural network",
+    "A computational model consisting of connected layers of learned transformations.",
+    "deep-learning-and-neural-networks"
+  ],
+  [
+    "Neuron",
+    "A mathematical unit that combines inputs using parameters and an activation.",
+    "artificial-neurons"
+  ],
+  [
+    "No-code",
+    "Creating solutions through visual interfaces or configuration rather than writing conventional source code.",
+    "building-with-no-code-tools"
+  ],
+  [
+    "Object detection",
+    "Predicting object categories and their positions within images.",
+    "image-classification-and-detection"
+  ],
+  [
+    "OCR (optical character recognition)",
+    "Recognizing written or printed characters from image data.",
+    "ocr-reading-text-in-images"
+  ],
+  [
+    "Optimizer",
+    "An algorithm that updates model parameters using signals such as gradients.",
+    "gradient-descent"
+  ],
+  [
+    "Orchestration",
+    "Coordinating components, tool calls and execution steps in a larger system.",
+    "designing-reliable-agent-workflows"
+  ],
+  [
+    "Output",
+    "Information produced by a model or application.",
+    "training-and-inference"
+  ],
+  [
+    "Overfitting",
+    "Learning details of training examples that do not generalize well to new examples.",
+    "model-evaluation-and-test-sets"
+  ],
+  [
+    "Parameter",
+    "A numerical value in a model that affects its predictions, often learned during training.",
+    "training-and-inference"
+  ],
+  [
+    "Patch (image)",
+    "A small image region processed as part of a larger image representation.",
+    "computer-vision"
+  ],
+  [
+    "Pattern recognition",
+    "Finding recurring structures in data that help identify or predict something.",
+    "pattern-recognition"
+  ],
+  [
+    "Pixel",
+    "An individual picture element represented by numerical intensity or color values.",
+    "computer-vision"
+  ],
+  [
+    "Precision",
+    "Among predicted positives, the fraction that are truly positive.",
+    "model-evaluation-and-test-sets"
+  ],
+  [
+    "Pretraining",
+    "An initial training stage that learns useful representations from data before further adaptation.",
+    "training-and-inference"
+  ],
+  [
+    "Prompt",
+    "An instruction, question or other input provided to a generative model.",
+    "prompt-engineering"
+  ],
+  [
+    "Prompt injection",
+    "Untrusted content attempting to change an AI system's intended instructions or behavior.",
+    "prompt-injection"
+  ],
+  [
+    "Prototype",
+    "An early version of a solution built to test a design or assumption.",
+    "from-idea-to-tested-prototype"
+  ],
+  [
+    "RAG (retrieval-augmented generation)",
+    "Retrieving relevant information and supplying it to a generative model at answer time.",
+    "retrieval-augmented-generation"
+  ],
+  [
+    "Recall",
+    "Among actual positives, the fraction correctly identified as positive.",
+    "model-evaluation-and-test-sets"
+  ],
+  [
+    "Regression",
+    "Predicting a numerical value rather than a category.",
+    "classification-and-prediction"
+  ],
+  [
+    "Reinforcement learning",
+    "Learning a decision policy from rewards associated with actions and outcomes.",
+    "reinforcement-learning"
+  ],
+  [
+    "Reranking",
+    "Rescoring retrieved candidates to improve the order of selected evidence.",
+    "chunking-and-retrieval"
+  ],
+  [
+    "Responsible AI",
+    "Designing and using AI with attention to safety, fairness, privacy and accountability.",
+    "responsible-ai"
+  ],
+  [
+    "Retrieval",
+    "Finding relevant data or documents in a collection.",
+    "retrieval-augmented-generation"
+  ],
+  [
+    "Reward",
+    "A numerical feedback signal used in reinforcement learning.",
+    "reinforcement-learning"
+  ],
+  [
+    "Sampling",
+    "Selecting an output from a probability distribution, rather than always choosing the highest score.",
+    "sampling-and-temperature"
+  ],
+  [
+    "Segmentation",
+    "Dividing an image or other data into labeled regions or parts.",
+    "image-classification-and-detection"
+  ],
+  [
+    "Semantic search",
+    "Finding information by related meaning, rather than requiring identical words.",
+    "vector-search-and-databases"
+  ],
+  [
+    "Sigmoid",
+    "A function that maps a real number to a value between zero and one.",
+    "artificial-neurons"
+  ],
+  [
+    "SLM (small language model)",
+    "A relatively compact language model, often chosen for cost, speed or deployment needs.",
+    "small-language-models"
+  ],
+  [
+    "Softmax",
+    "A function converting a vector of scores into a distribution of nonnegative values summing to one.",
+    "large-language-models"
+  ],
+  [
+    "Speech recognition",
+    "Converting spoken audio into text or related structured output.",
+    "audio-and-speech-ai"
+  ],
+  [
+    "Supervised learning",
+    "Learning from examples paired with target values or labels.",
+    "machine-learning"
+  ],
+  [
+    "System instructions",
+    "Application-provided directions that help define how an assistant should behave.",
+    "what-happens-when-you-ask-an-ai-a-question"
+  ],
+  [
+    "Temperature",
+    "A decoding setting that changes how sharply probability is distributed among candidates.",
+    "sampling-and-temperature"
+  ],
+  [
+    "Test set",
+    "Examples held apart from model fitting and tuning for a final evaluation.",
+    "data-quality-and-splits"
+  ],
+  [
+    "Token",
+    "A unit of model input or output produced by a tokenizer; not necessarily a complete word.",
+    "tokens"
+  ],
+  [
+    "Tokenizer",
+    "A method for converting text into tokens and numerical identifiers and often decoding them back.",
+    "tokens"
+  ],
+  [
+    "Tool calling",
+    "A mechanism for an AI application to request an external operation with structured arguments.",
+    "tool-calling"
+  ],
+  [
+    "Training",
+    "Adjusting a model's parameters using data and an objective.",
+    "training-and-inference"
+  ],
+  [
+    "Training set",
+    "The examples used to fit model parameters.",
+    "data-quality-and-splits"
+  ],
+  [
+    "Transformer",
+    "A neural network architecture built around attention and other learned transformations.",
+    "transformers-and-attention"
+  ],
+  [
+    "Unsupervised learning",
+    "Learning useful patterns or structure without explicit target labels for each example.",
+    "machine-learning"
+  ],
+  [
+    "Validation set",
+    "Examples used to select settings or monitor progress without directly fitting parameters.",
+    "data-quality-and-splits"
+  ],
+  [
+    "Vector",
+    "An ordered collection of numerical values.",
+    "embeddings"
+  ],
+  [
+    "Vector database",
+    "A system that stores vectors and supports searching by similarity or other conditions.",
+    "vector-search-and-databases"
+  ],
+  [
+    "Workflow",
+    "An organized sequence of steps, rules and actions to accomplish a task.",
+    "ai-automation"
+  ],
+  [
+    "Zero-shot prompting",
+    "Requesting a task without providing worked examples of the desired response.",
+    "prompt-engineering"
+  ]
+]

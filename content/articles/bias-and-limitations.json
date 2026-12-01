@@ -29,6 +29,10 @@
       "text": "A fictional speech recognition system trained mostly on quiet recordings may perform poorly in noisy rooms or with underrepresented accents. More representative testing can reveal where improvement is needed."
     },
     {
+      "heading": "Measure performance across conditions",
+      "text": "A hypothetical speech recognizer might transcribe quiet recordings well and struggle with noisy recordings or less represented accents. A high overall score can hide those failures. Compare performance on relevant groups and environments and seek representative feedback. Choose an appropriate mitigation for the actual error rather than assuming one fairness metric covers every use."
+    },
+    {
       "heading": "Check your understanding",
       "text": "Can a high overall accuracy score hide important failures?"
     }
@@ -40,7 +44,7 @@
     }
   ],
   "check_answer": "Yes. Examine performance across relevant conditions and groups.",
-  "stage": 8,
+  "stage": 18,
   "practice": "Design a test set for a hypothetical voice assistant that includes varied speakers, noise levels and microphones.",
   "diagram": [
     "Data",

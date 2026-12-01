@@ -4,7 +4,7 @@
   "category": "Learn",
   "kind": "lesson",
   "level": "Intermediate",
-  "order": 4,
+  "order": 2,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
@@ -29,6 +29,10 @@
       "text": "An assistant might remember that you prefer vegetarian meals using an explicit saved preference. It could then include that fact in a new meal-planning request without changing model weights."
     },
     {
+      "heading": "Three different stores of information",
+      "text": "The current conversation is context. A saved user preference may be stored by the application and reintroduced later. A document index may retrieve a relevant passage only when queried. None necessarily changes model weights. Check the application’s controls for memory, retention and deletion, and avoid putting sensitive facts into systems without appropriate authorization."
+    },
+    {
       "heading": "Check your understanding",
       "text": "Is persistent memory identical to a long context window?"
     }
@@ -40,7 +44,7 @@
     }
   ],
   "check_answer": "No. Stored memory can be retrieved later; a context window is the information available for a particular request.",
-  "stage": 6,
+  "stage": 13,
   "practice": "List two harmless preferences worth retaining and two sensitive details that should not be stored. Consider how you would correct an outdated preference.",
   "diagram": [
     "Store selected information",

@@ -4,8 +4,8 @@
   "category": "Learn",
   "kind": "lesson",
   "level": "Intermediate",
-  "stage": 4,
-  "order": 11,
+  "stage": 7,
+  "order": 7,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
@@ -24,6 +24,10 @@
     {
       "heading": "A worked example",
       "text": "For “A rainy day is perfect for a cup of…”, a model might favor tea and coffee. A more varied sampling setting can select less common alternatives. An exact classification task may prefer consistent decoding rather than creative variation."
+    },
+    {
+      "heading": "Compare candidate scores",
+      "text": "Imagine the model assigns different scores to the words tea, coffee and water after a sentence fragment. Lower temperature generally concentrates the distribution on higher-scoring candidates; higher temperature spreads it out. Selecting the largest score is another decoding strategy. Actual output also depends on other settings and context. Temperature is not a direct control for truthfulness."
     },
     {
       "heading": "Check your understanding",

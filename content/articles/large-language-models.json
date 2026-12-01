@@ -29,18 +29,34 @@
       "text": "With “The child packed a pencil and a ___ for school”, notebook is a plausible continuation. Change school to camping and the distribution may change. Repeating this process can produce long responses, code or structured output. Plausibility does not establish factual correctness."
     },
     {
+      "heading": "What is actually large?",
+      "text": "The word large often refers to the scale of the learned parameter set, training data and computational resources. Parameters are numerical values used by the network, not a database of sentences. A model may acquire patterns that encode facts, styles and relationships, but cannot reliably look up every training example. Size alone does not determine accuracy, latency or suitability."
+    },
+    {
+      "heading": "From text to a distribution",
+      "text": "An autoregressive language model receives token IDs, maps them to vectors and processes those vectors through layers. At the output it computes a score for each candidate next token. A softmax operation can convert these scores into a probability distribution. A decoding rule chooses a token, adds it to the sequence and repeats. Some systems use more complex decoding strategies; the basic idea remains conditional generation."
+    },
+    {
+      "heading": "Why a conversation feels coherent",
+      "text": "Each new token depends on the available context, including earlier conversation turns and previously generated tokens. Instruction tuning helps models respond to requests rather than simply continue arbitrary documents. The application may also provide system instructions and retrieved evidence. These mechanisms explain why changing the audience or adding an example can alter a response without retraining the model."
+    },
+    {
+      "heading": "Try a controlled comparison",
+      "text": "Give an assistant the same question twice: first without context, then with a short fictional reference paragraph. Ask it to distinguish statements supported by the paragraph from assumptions. The second answer can be more relevant even though the underlying model weights have not changed. This illustrates the distinction between context and learned parameters."
+    },
+    {
       "heading": "Check your understanding",
       "text": "Does an LLM look up a database entry for every word it generates?"
     }
   ],
   "sources": [
     {
-      "label": "Further reading — technical and educational background",
+      "label": "Hugging Face — inside the NLP pipeline",
       "url": "https://huggingface.co/learn/llm-course/chapter2/2"
     }
   ],
   "check_answer": "Not normally. It generates from learned parameters and context, though an application may supply retrieved facts or tools.",
-  "stage": 4,
+  "stage": 7,
   "practice": "Try completing two sentences yourself: “The bank approved my…” and “We sat on the river bank and…”. Notice how context changes the likely meaning and continuation.",
   "diagram": [
     "Text",

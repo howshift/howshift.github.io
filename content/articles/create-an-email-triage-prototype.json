@@ -35,6 +35,10 @@
     {
       "heading": "Make the result your own",
       "text": "Deliverable: a triage table with sender alias, category, reason and suggested action. Test an ambiguous deadline and phishing-like message. Adapt the sample to your own constraints rather than assuming it is a personalized recommendation."
+    },
+    {
+      "heading": "A test dataset and expected output",
+      "text": "Use three fictional messages: meeting moved to tomorrow → time-sensitive; newsletter → routine; invoice due Friday → review deadline. Define the output as category, brief reason and suggested action. Test an ambiguous message and expect review rather than automatic deletion or sending. Do not connect a real mailbox until the prototype and its permissions have been reviewed."
     }
   ],
   "sources": [

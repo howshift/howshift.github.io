@@ -4,8 +4,8 @@
   "category": "Learn",
   "kind": "lesson",
   "level": "Advanced",
-  "stage": 7,
-  "order": 7,
+  "stage": 17,
+  "order": 2,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
@@ -25,6 +25,10 @@
     {
       "heading": "A worked example",
       "text": "Build a prototype that receives a fictional feedback form, categorizes the comment and creates a draft summary. Add a review step before sending the summary to anyone."
+    },
+    {
+      "heading": "Prototype a three-step intake",
+      "text": "Use a fictional form with category and request text. Route known categories using visual rules, and ask a model to propose a summary of unfamiliar text only if needed. Send the output to a preview screen rather than a live customer system. Test missing fields, duplicates and unexpected input. No-code removes some syntax, not the need for testing or permissions."
     },
     {
       "heading": "Check your understanding",

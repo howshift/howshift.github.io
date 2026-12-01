@@ -4,8 +4,8 @@
   "category": "Learn",
   "kind": "lesson",
   "level": "Intermediate",
-  "stage": 5,
-  "order": 6,
+  "stage": 6,
+  "order": 2,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
@@ -24,6 +24,10 @@
     {
       "heading": "A worked example",
       "text": "A prompt describing “a fictional reading nook, warm lighting, watercolor style” can guide composition and style. Asking for a poster with exact wording may require editing or a separate layout tool afterward."
+    },
+    {
+      "heading": "A denoising analogy",
+      "text": "Imagine a model learning to remove random noise from training images at different noise levels. At generation time, many diffusion-based systems start from noise and repeatedly estimate a less noisy representation, guided by a prompt. A decoder may convert latent representations into pixels. The resulting image is a new sample, not a literal photograph of an event. Other image generators can use different architectures."
     },
     {
       "heading": "Check your understanding",

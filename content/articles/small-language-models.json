@@ -4,7 +4,7 @@
   "category": "Learn",
   "kind": "lesson",
   "level": "Intermediate",
-  "order": 7,
+  "order": 2,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
@@ -29,6 +29,10 @@
       "text": "A local model might categorize support tickets into five topics, while a larger model helps analyze complex documents. Compare both on the same test examples before choosing."
     },
     {
+      "heading": "Choose according to the task",
+      "text": "A compact model might be sufficient for routing support messages into five well-defined categories. A larger model might handle more varied instructions or complex documents, but cost, latency, hardware and privacy constraints matter. Test each candidate on the same representative inputs and measure quality and response time. The name small or large is not a standardized guarantee."
+    },
+    {
       "heading": "Check your understanding",
       "text": "Is a smaller model necessarily less useful?"
     }
@@ -40,7 +44,7 @@
     }
   ],
   "check_answer": "No. It may be better suited to a particular task or deployment constraint.",
-  "stage": 4,
+  "stage": 7,
   "practice": "Define a narrow task with ten example inputs and a desired output. Decide which quality, speed and privacy constraints matter most.",
   "diagram": [
     "Task",

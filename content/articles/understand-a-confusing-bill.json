@@ -34,6 +34,10 @@
     {
       "heading": "Try a variation",
       "text": "Draft a short question to the provider about the $25 fee and what next month's bill should include."
+    },
+    {
+      "heading": "An itemized fictional bill",
+      "text": "Assume the bill shows a previous balance of $0, a monthly service charge of $60, an adjustment of $10, and tax of $9.10. The expected total is $79.10. If the bill requests $89.10, ask the provider to explain the $10 difference. A useful AI-generated output would separate charges, identify unexplained differences and draft questions without inventing a reason for the discrepancy."
     }
   ],
   "sources": [

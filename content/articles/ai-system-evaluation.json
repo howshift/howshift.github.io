@@ -4,7 +4,7 @@
   "category": "Learn",
   "kind": "lesson",
   "level": "Advanced",
-  "stage": 8,
+  "stage": 18,
   "order": 7,
   "date": "2026-11-30",
   "tags": [
@@ -26,6 +26,10 @@
       "text": "A fictional document assistant retrieves the correct policy but cites a different paragraph. Retrieval passed, yet grounding failed. A test report should distinguish these issues so the right component can be improved."
     },
     {
+      "heading": "Measure each stage separately",
+      "text": "For a document question-answering system, check retrieval recall, whether the answer is supported by retrieved evidence, whether citations resolve, and whether permissions are enforced. For a tool-enabled agent, test actual actions and side effects, not just final text. Use a held-out set of cases and retest after changing prompts, models or integrations."
+    },
+    {
       "heading": "Check your understanding",
       "text": "Why distinguish model accuracy from system reliability?"
     }
@@ -43,7 +47,7 @@
   ],
   "sources": [
     {
-      "label": "Further reading — technical and educational background",
+      "label": "NIST — AI Risk Management Framework",
       "url": "https://www.nist.gov/itl/ai-risk-management-framework"
     }
   ]

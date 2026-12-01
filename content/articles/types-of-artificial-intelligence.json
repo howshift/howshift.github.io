@@ -5,7 +5,7 @@
   "kind": "lesson",
   "level": "Beginner",
   "stage": 1,
-  "order": 6,
+  "order": 4,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
@@ -24,6 +24,10 @@
     {
       "heading": "A worked example",
       "text": "A thermostat with a fixed threshold, a model predicting energy use and an assistant suggesting an energy-saving plan represent different levels and kinds of automation. The second and third can use AI without being conscious."
+    },
+    {
+      "heading": "Different labels describe different dimensions",
+      "text": "Narrow AI refers to scope, while generative AI describes an output-producing capability. A narrow image generator can make pictures, while a narrow classifier can identify categories. General-purpose assistants can handle many tasks but that alone does not establish artificial general intelligence. Treat claims about AGI as dependent on the definition and evidence, rather than a product category with a universally agreed threshold."
     },
     {
       "heading": "Check your understanding",

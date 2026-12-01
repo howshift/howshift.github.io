@@ -29,6 +29,10 @@
       "text": "If an assistant summarizes a fictional handbook, compare every important claim with the handbook. A beautiful summary that reverses an exception is not successful."
     },
     {
+      "heading": "Use a claim-by-claim check",
+      "text": "A travel answer might include an itinerary, visa claim and estimated fare. The itinerary can be judged against preferences, while the visa claim must be checked with official authorities and the fare with current booking sources. Different claims require different validation. A useful evaluation separates factual accuracy, completeness, relevance and actionability."
+    },
+    {
       "heading": "Check your understanding",
       "text": "Should all AI tasks use the same metric?"
     }
@@ -40,7 +44,7 @@
     }
   ],
   "check_answer": "No. The metric should reflect the task and consequences of mistakes.",
-  "stage": 8,
+  "stage": 18,
   "practice": "Create a five-point rubric for a travel itinerary: budget, dates, transportation, realistic timing and accessibility. Assess a sample itinerary against it.",
   "diagram": [
     "Define success",

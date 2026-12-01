@@ -4,8 +4,8 @@
   "category": "Learn",
   "kind": "lesson",
   "level": "Intermediate",
-  "stage": 5,
-  "order": 3,
+  "stage": 9,
+  "order": 2,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
@@ -24,6 +24,10 @@
     {
       "heading": "A worked example",
       "text": "Imagine a photo containing two apples and a banana. Classification might identify fruit types; detection marks three locations; segmentation outlines each visible fruit. These are different answers to different questions."
+    },
+    {
+      "heading": "One picture, three different answers",
+      "text": "A kitchen image contains a cup, a plate and a spoon. Classification might say kitchen scene or identify the dominant object. Detection returns object classes and bounding boxes. Segmentation assigns labels to regions, potentially outlining the objects more precisely. Evaluate each output against its intended task; a correct image label does not prove the location or boundary is correct."
     },
     {
       "heading": "Check your understanding",

@@ -4,7 +4,7 @@
   "category": "Learn",
   "kind": "lesson",
   "level": "Intermediate",
-  "order": 5,
+  "order": 2,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
@@ -29,6 +29,10 @@
       "text": "For “What is the total of 12.50, 8.25 and 3.00?”, a host can pass the numbers to a calculator tool and return 23.75. The assistant then explains the total. For a calendar action, the host might ask the user to confirm before creating an event."
     },
     {
+      "heading": "A calculation tool request",
+      "text": "A model receives a request to total fictional invoice lines. The application offers a calculator with numeric arguments. The model proposes a structured call, the application validates it and executes the arithmetic, then returns the result to the model. Tool availability does not imply permission to use every tool for every task. Check the actual returned value and handle invalid arguments."
+    },
+    {
       "heading": "Check your understanding",
       "text": "Who should enforce permissions for a tool?"
     }
@@ -40,7 +44,7 @@
     }
   ],
   "check_answer": "The host or underlying service must enforce permissions; model instructions alone are not sufficient.",
-  "stage": 6,
+  "stage": 14,
   "practice": "Design a fictional calculator tool with two number inputs and one output. Write a valid request and one invalid request the host should reject.",
   "diagram": [
     "User request",

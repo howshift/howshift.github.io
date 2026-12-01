@@ -4,7 +4,7 @@
   "category": "Learn",
   "kind": "lesson",
   "level": "Intermediate",
-  "order": 1,
+  "order": 3,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
@@ -29,18 +29,38 @@
       "text": "A fictional library handbook says members may borrow five books for 21 days, with a seven-day loan for new releases. For “How long can I borrow a new release?” retrieval should find the exception and the answer should cite the seven-day rule, not invent an answer or simply use the general rule."
     },
     {
+      "heading": "Preparation and question time are different",
+      "text": "Consider a fictional library with a handbook, a FAQ and a list of opening hours. Before answering questions, the application extracts text, preserves document titles and dates, splits the text into searchable passages and builds an index. It may store embeddings alongside original text and permission metadata. When the user asks a question, the index is queried; the entire handbook need not enter the model context."
+    },
+    {
+      "heading": "A concrete retrieval run",
+      "text": "Question: How long can I borrow a new release? Candidate A says ordinary books have 21-day loans. Candidate B says new releases have seven-day loans. Candidate C describes membership cards. A useful retrieval step returns B and possibly A, while excluding C. The generation prompt should tell the model to answer using the passages, acknowledge insufficient evidence and identify the source. A plausible answer is: New releases have a seven-day loan (Handbook, section 2)."
+    },
+    {
+      "heading": "Why retrieval can fail",
+      "text": "A search might retrieve the general rule and miss the exception. Chunking could split a condition from its consequence. A relevant passage might be outdated or inaccessible. Reranking helps compare retrieved candidates, but it cannot recover a document that was never indexed or retrieved. The generator can also misread a correct passage. Evaluate retrieval and answer quality separately."
+    },
+    {
+      "heading": "Compare RAG with model training",
+      "text": "Adding a new library rule to the index can make it available at question time after indexing. Fine-tuning instead changes learned parameters and is usually better suited to adapting task behavior or format than guaranteeing exact current rules. Neither method removes the need for evidence checks. RAG also does not require a vector database; keyword search or a hybrid approach may be suitable."
+    },
+    {
+      "heading": "A small evaluation set",
+      "text": "Create five questions whose answers are in the handbook, two questions that are not answered anywhere and one question about an exception. Record the expected source passage and answer for each. Check whether retrieval finds the source and whether the model correctly uses it or abstains. Repeat after changing the chunk size or index settings."
+    },
+    {
       "heading": "Check your understanding",
       "text": "Does RAG train the model on the retrieved documents?"
     }
   ],
   "sources": [
     {
-      "label": "Further reading — technical and educational background",
+      "label": "IBM — retrieval-augmented generation",
       "url": "https://www.ibm.com/think/topics/retrieval-augmented-generation"
     }
   ],
   "check_answer": "No. RAG supplies relevant information during inference. Fine-tuning changes model parameters.",
-  "stage": 6,
+  "stage": 12,
   "practice": "Create a small handbook with three rules. Ask a question, manually select the relevant paragraph, then give only that paragraph and the question to an assistant. Compare with the same question without the paragraph. This is a manual simulation of retrieval-augmented generation.",
   "diagram": [
     "Documents",

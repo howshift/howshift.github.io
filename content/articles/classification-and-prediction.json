@@ -4,8 +4,8 @@
   "category": "Learn",
   "kind": "lesson",
   "level": "Intermediate",
-  "stage": 3,
-  "order": 4,
+  "stage": 4,
+  "order": 2,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
@@ -25,6 +25,10 @@
     {
       "heading": "A worked example",
       "text": "If a spam filter flags 12 messages and two are legitimate, lowering its sensitivity may reduce those false positives but let more spam through. A delivery-time model instead predicts minutes and can be evaluated by the size of its prediction errors."
+    },
+    {
+      "heading": "Two outputs from the same situation",
+      "text": "A model might predict whether a package arrives late (classification) or estimate its arrival time in hours (regression). A classification score of 0.7 does not mean 70 percent of all packages are late. A model can be poorly calibrated. Regression can be evaluated using absolute prediction errors; classification can be evaluated using precision and recall. Choose metrics based on the consequences of errors."
     },
     {
       "heading": "Check your understanding",

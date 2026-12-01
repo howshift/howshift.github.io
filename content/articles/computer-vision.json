@@ -4,8 +4,8 @@
   "category": "Learn",
   "kind": "lesson",
   "level": "Intermediate",
-  "stage": 5,
-  "order": 2,
+  "stage": 9,
+  "order": 1,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
@@ -26,6 +26,22 @@
       "text": "Consider a bicycle photo. Pixel patterns indicate edges, wheels, frame and surrounding objects. A recognition model can classify the image; an object detector can locate the bicycle; a multimodal assistant can answer a question about visible features. If a wheel is hidden, the model may infer it, but that inference should not be reported as observed fact."
     },
     {
+      "heading": "From a photograph to numbers",
+      "text": "A digital color image can be represented by a grid of red, green and blue intensities. A 224 × 224 image contains 50,176 pixel positions, each with three channels. Models commonly resize and normalize images before processing them. That numerical representation does not itself say what the object is."
+    },
+    {
+      "heading": "Two common approaches",
+      "text": "Convolutional networks apply learned filters over nearby pixels to discover useful local patterns. Vision transformers divide an image into patches, project those patches into vectors and use attention to combine information across positions. Both approaches can learn more complex representations through multiple layers. Real systems may combine them or use specialized architectures."
+    },
+    {
+      "heading": "A worked visual example",
+      "text": "Suppose the image contains a red mug on a white desk. Early computations might respond to color boundaries and curves; later representations may capture the handle and cup shape. A classifier produces scores for categories. A detector also estimates where objects appear, and a segmentation system labels individual regions or pixels. These are distinct outputs."
+    },
+    {
+      "heading": "Where vision meets language",
+      "text": "A multimodal assistant may use an image encoder to produce features that a language model can consume or combine text and image representations in another way. It can then answer questions about a picture. Small text, unusual lighting, occlusion and spatial reasoning remain challenging; read critical numbers directly and compare with the original image."
+    },
+    {
       "heading": "Check your understanding",
       "text": "What does a vision transformer receive instead of a human-like visual experience?"
     }
@@ -42,6 +58,10 @@
     "Recognition or language response"
   ],
   "sources": [
+    {
+      "label": "Hugging Face — image processors",
+      "url": "https://huggingface.co/docs/transformers/image_processors"
+    },
     {
       "label": "Further reading — technical and educational background",
       "url": "https://huggingface.co/docs/transformers/model_doc/vit"

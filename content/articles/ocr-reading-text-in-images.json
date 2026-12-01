@@ -4,8 +4,8 @@
   "category": "Learn",
   "kind": "lesson",
   "level": "Intermediate",
-  "stage": 5,
-  "order": 4,
+  "stage": 9,
+  "order": 3,
   "date": "2026-11-30",
   "tags": [
     "ai literacy",
@@ -24,6 +24,14 @@
     {
       "heading": "A worked example",
       "text": "A receipt shows “12.50” in small print. OCR may produce “12.80” if the image is blurred. A language model summarizing the extracted text could repeat that error. Comparing the result with the original image is important for numbers and dates."
+    },
+    {
+      "heading": "A document has both pixels and structure",
+      "text": "OCR may locate text regions, recognize character sequences and then reconstruct reading order. A scanned invoice can contain line items, totals, dates and columns. Recognizing the digits is different from identifying which number is the subtotal. Layout analysis or a multimodal model can help with the latter task."
+    },
+    {
+      "heading": "Test with a synthetic receipt",
+      "text": "Create a receipt with two items costing 12.50 and 7.25, subtotal 19.75. Rotate it slightly or reduce contrast. Compare the extracted characters to the original and then check arithmetic separately. An OCR result of 19.15 may look plausible but is wrong; verify financial identifiers and amounts against the source."
     },
     {
       "heading": "Check your understanding",
